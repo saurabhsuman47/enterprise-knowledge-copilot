@@ -1,4 +1,4 @@
-from fastapi import HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 from openai import (
     APIConnectionError,
     APIStatusError,
@@ -10,10 +10,13 @@ from openai import (
 )
 from pydantic import AwareDatetime, BaseModel, Field
 
+from app.api.dependencies import get_rag_service
 from app.infrastructure.llm.providers.openai_provider import EmptyLLMResponseError
 from app.services.generation.citation_validator import InvalidCitationError
 from app.services.generation.service import RAGService
 from app.services.retrieval.service import RetrievalMode
+
+router = APIRouter(prefix="/chat", tags=["Chat"])
 
 
 class ChatRequest(BaseModel):
@@ -52,3 +55,17 @@ class ChatController:
             raise HTTPException(502, "LLM response could not be used") from exc
         except ValueError as exc:
             raise HTTPException(400, str(exc)) from exc
+
+
+def get_chat_controller(
+    service: RAGService = Depends(get_rag_service),
+) -> ChatController:
+    return ChatController(service)
+
+
+@router.post("")
+def chat(
+    request: ChatRequest,
+    controller: ChatController = Depends(get_chat_controller),
+):
+    return controller.chat(request)

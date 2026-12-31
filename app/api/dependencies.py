@@ -4,9 +4,6 @@ import tiktoken
 from fastapi import Depends, HTTPException
 from sqlalchemy.orm import Session
 
-from app.api.v1.chat import ChatController
-from app.api.v1.documents import DocumentController
-from app.api.v1.search import SearchController
 from app.core.config import get_settings
 from app.infrastructure.database.connection import get_db
 from app.infrastructure.llm.llm_provider import LLMProvider
@@ -35,18 +32,6 @@ def get_retrieval_service(
     repository: DocumentRepository = Depends(get_document_repository),
 ) -> RetrievalService:
     return RetrievalService(repository)
-
-
-def get_document_controller(
-    service: IngestionService = Depends(get_ingestion_service),
-) -> DocumentController:
-    return DocumentController(service)
-
-
-def get_search_controller(
-    service: RetrievalService = Depends(get_retrieval_service),
-) -> SearchController:
-    return SearchController(service)
 
 
 @lru_cache
@@ -84,9 +69,3 @@ def get_rag_service(
     context_builder: ContextBuilder = Depends(get_context_builder),
 ) -> RAGService:
     return RAGService(retriever, llm, context_builder)
-
-
-def get_chat_controller(
-    service: RAGService = Depends(get_rag_service),
-) -> ChatController:
-    return ChatController(service)

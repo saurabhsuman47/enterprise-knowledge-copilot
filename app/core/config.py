@@ -9,7 +9,6 @@ class Settings(BaseSettings):
     database_url: str
 
     embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
-    embedding_dimension: int = 384
     embedding_device: str = "cpu"
 
     # Content tokens, excluding the embedding model's special tokens.

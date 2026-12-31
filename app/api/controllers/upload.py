@@ -1,13 +1,17 @@
 from datetime import datetime
 from uuid import UUID
 
-from fastapi import HTTPException, UploadFile
+from fastapi import APIRouter, Depends, Form, HTTPException, UploadFile
+from pydantic import AwareDatetime
 from starlette.concurrency import run_in_threadpool
 
+from app.api.dependencies import get_ingestion_service
 from app.services.ingestion.service import IngestionService
 
+router = APIRouter(prefix="/documents", tags=["Documents"])
 
-class DocumentController:
+
+class DocumentUploadController:
     def __init__(self, service: IngestionService):
         self.service = service
 
@@ -35,3 +39,25 @@ class DocumentController:
             )
         except ValueError as exc:
             raise HTTPException(400, str(exc)) from exc
+
+
+def get_document_upload_controller(
+    service: IngestionService = Depends(get_ingestion_service),
+) -> DocumentUploadController:
+    return DocumentUploadController(service)
+
+
+@router.post("/upload")
+async def upload_document(
+    file: UploadFile,
+    logical_document_id: UUID | None = Form(
+        None,
+        description="For replacements, use the original upload's logical_document_id.",
+    ),
+    effective_from: AwareDatetime | None = Form(
+        None,
+        description="Replacement start, including timezone. Must follow the latest edition.",
+    ),
+    controller: DocumentUploadController = Depends(get_document_upload_controller),
+):
+    return await controller.upload_document(file, logical_document_id, effective_from)

@@ -10,7 +10,7 @@ from pathlib import Path
 from time import perf_counter
 from uuid import UUID, uuid4
 
-from sqlalchemy import delete, text
+from sqlalchemy import delete
 from sqlalchemy.orm import Session
 
 from app.api.dependencies import get_context_builder
