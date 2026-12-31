@@ -1,0 +1,202 @@
+[
+  {
+    "id": "downtime",
+    "source": "downtime.md",
+    "evidence": "Reduce machine downtime by monitoring equipment condition",
+    "queries": [
+      "How can we reduce machine downtime?",
+      "How do we keep production equipment running with fewer stoppages?"
+    ],
+    "query_id": "downtime-1",
+    "query": "How can we reduce machine downtime?",
+    "expected": {
+      "chunk_id": 72,
+      "document_id": "973957df-e0f9-470b-8f05-9b2d064c9997",
+      "logical_document_id": "2b152797-9087-4993-b027-0e6909e7fe83",
+      "version": 1,
+      "page_number": null,
+      "start_char": 29,
+      "end_char": 86
+    }
+  },
+  {
+    "id": "downtime",
+    "source": "downtime.md",
+    "evidence": "Reduce machine downtime by monitoring equipment condition",
+    "queries": [
+      "How can we reduce machine downtime?",
+      "How do we keep production equipment running with fewer stoppages?"
+    ],
+    "query_id": "downtime-2",
+    "query": "How do we keep production equipment running with fewer stoppages?",
+    "expected": {
+      "chunk_id": 72,
+      "document_id": "973957df-e0f9-470b-8f05-9b2d064c9997",
+      "logical_document_id": "2b152797-9087-4993-b027-0e6909e7fe83",
+      "version": 1,
+      "page_number": null,
+      "start_char": 29,
+      "end_char": 86
+    }
+  },
+  {
+    "id": "mttr",
+    "source": "mttr.md",
+    "evidence": "MTTR means Mean Time To Repair",
+    "queries": [
+      "What is MTTR?",
+      "What does the MTTR maintenance metric measure?"
+    ],
+    "query_id": "mttr-1",
+    "query": "What is MTTR?",
+    "expected": {
+      "chunk_id": 73,
+      "document_id": "7625369b-185d-41b4-89c0-ff9a50d38ca2",
+      "logical_document_id": "4e8ac345-64f3-4c16-bf06-cfe989a73581",
+      "version": 1,
+      "page_number": null,
+      "start_char": 28,
+      "end_char": 58
+    }
+  },
+  {
+    "id": "mttr",
+    "source": "mttr.md",
+    "evidence": "MTTR means Mean Time To Repair",
+    "queries": [
+      "What is MTTR?",
+      "What does the MTTR maintenance metric measure?"
+    ],
+    "query_id": "mttr-2",
+    "query": "What does the MTTR maintenance metric measure?",
+    "expected": {
+      "chunk_id": 73,
+      "document_id": "7625369b-185d-41b4-89c0-ff9a50d38ca2",
+      "logical_document_id": "4e8ac345-64f3-4c16-bf06-cfe989a73581",
+      "version": 1,
+      "page_number": null,
+      "start_char": 28,
+      "end_char": 58
+    }
+  },
+  {
+    "id": "e1045",
+    "source": "e1045.md",
+    "evidence": "For error code E1045, stop the machine and contact the maintenance supervisor",
+    "queries": [
+      "Find error code E1045",
+      "Who should I call for E1045?"
+    ],
+    "query_id": "e1045-1",
+    "query": "Find error code E1045",
+    "expected": {
+      "chunk_id": 74,
+      "document_id": "4802a573-0b74-40ab-9b82-35e934769ff3",
+      "logical_document_id": "aacf527b-3151-4cbe-8cfa-dd9dd3ab6e68",
+      "version": 1,
+      "page_number": null,
+      "start_char": 25,
+      "end_char": 102
+    }
+  },
+  {
+    "id": "e1045",
+    "source": "e1045.md",
+    "evidence": "For error code E1045, stop the machine and contact the maintenance supervisor",
+    "queries": [
+      "Find error code E1045",
+      "Who should I call for E1045?"
+    ],
+    "query_id": "e1045-2",
+    "query": "Who should I call for E1045?",
+    "expected": {
+      "chunk_id": 74,
+      "document_id": "4802a573-0b74-40ab-9b82-35e934769ff3",
+      "logical_document_id": "aacf527b-3151-4cbe-8cfa-dd9dd3ab6e68",
+      "version": 1,
+      "page_number": null,
+      "start_char": 25,
+      "end_char": 102
+    }
+  },
+  {
+    "id": "preventive-maintenance",
+    "source": "preventive-maintenance.md",
+    "evidence": "Preventive maintenance is scheduled inspection and servicing",
+    "queries": [
+      "How does preventive maintenance work?",
+      "How is routine equipment servicing carried out before a failure?"
+    ],
+    "query_id": "preventive-maintenance-1",
+    "query": "How does preventive maintenance work?",
+    "expected": {
+      "chunk_id": 75,
+      "document_id": "4ad48147-f26c-4722-ade3-d77b6c0d5a75",
+      "logical_document_id": "742edd36-1029-41be-8496-1da24a5793e3",
+      "version": 1,
+      "page_number": null,
+      "start_char": 36,
+      "end_char": 96
+    }
+  },
+  {
+    "id": "preventive-maintenance",
+    "source": "preventive-maintenance.md",
+    "evidence": "Preventive maintenance is scheduled inspection and servicing",
+    "queries": [
+      "How does preventive maintenance work?",
+      "How is routine equipment servicing carried out before a failure?"
+    ],
+    "query_id": "preventive-maintenance-2",
+    "query": "How is routine equipment servicing carried out before a failure?",
+    "expected": {
+      "chunk_id": 75,
+      "document_id": "4ad48147-f26c-4722-ade3-d77b6c0d5a75",
+      "logical_document_id": "742edd36-1029-41be-8496-1da24a5793e3",
+      "version": 1,
+      "page_number": null,
+      "start_char": 36,
+      "end_char": 96
+    }
+  },
+  {
+    "id": "asset",
+    "source": "asset-p1-asm-004.md",
+    "evidence": "Asset ID P1-ASM-004 identifies the assembly conveyor",
+    "queries": [
+      "Find asset ID P1-ASM-004",
+      "Which equipment has identifier P1-ASM-004?"
+    ],
+    "query_id": "asset-1",
+    "query": "Find asset ID P1-ASM-004",
+    "expected": {
+      "chunk_id": 76,
+      "document_id": "89d24cd8-6307-4ec3-8fc3-0ec30fd0eeca",
+      "logical_document_id": "37c677ee-ed40-455d-bdb5-b8988d9c2669",
+      "version": 1,
+      "page_number": null,
+      "start_char": 18,
+      "end_char": 70
+    }
+  },
+  {
+    "id": "asset",
+    "source": "asset-p1-asm-004.md",
+    "evidence": "Asset ID P1-ASM-004 identifies the assembly conveyor",
+    "queries": [
+      "Find asset ID P1-ASM-004",
+      "Which equipment has identifier P1-ASM-004?"
+    ],
+    "query_id": "asset-2",
+    "query": "Which equipment has identifier P1-ASM-004?",
+    "expected": {
+      "chunk_id": 76,
+      "document_id": "89d24cd8-6307-4ec3-8fc3-0ec30fd0eeca",
+      "logical_document_id": "37c677ee-ed40-455d-bdb5-b8988d9c2669",
+      "version": 1,
+      "page_number": null,
+      "start_char": 18,
+      "end_char": 70
+    }
+  }
+]

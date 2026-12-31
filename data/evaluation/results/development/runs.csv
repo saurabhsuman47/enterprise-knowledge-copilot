@@ -1,0 +1,91 @@
+query_id,query,split,mode,repeat,as_of,top_k,expected_source,expected_chunk_id,expected_rank,elapsed_ms
+mttr-1,What is MTTR?,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,2.9558329842984676
+asset-1,Find asset ID P1-ASM-004,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,16.459040925838053
+e1045-2,Who should I call for E1045?,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,,2.003125031478703
+asset-2,Which equipment has identifier P1-ASM-004?,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,20.25983401108533
+mttr-1,What is MTTR?,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,12.742375023663044
+e1045-1,Find error code E1045,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,,2.030791947618127
+asset-2,Which equipment has identifier P1-ASM-004?,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,13.901500031352043
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,,2.471958054229617
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,,3.301749937236309
+e1045-2,Who should I call for E1045?,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,16.609624959528446
+preventive-maintenance-1,How does preventive maintenance work?,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,9.058999945409596
+asset-2,Which equipment has identifier P1-ASM-004?,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,1.914417021907866
+downtime-1,How can we reduce machine downtime?,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,1.069582998752594
+e1045-2,Who should I call for E1045?,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,15.673874993808568
+asset-1,Find asset ID P1-ASM-004,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,11.105958954431117
+mttr-2,What does the MTTR maintenance metric measure?,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,12.183208018541336
+mttr-1,What is MTTR?,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,9.205666952766478
+preventive-maintenance-1,How does preventive maintenance work?,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,0.9557500015944242
+mttr-2,What does the MTTR maintenance metric measure?,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,9.044167003594339
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,12.181250029243529
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,11.30745792761445
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,16.319959075190127
+asset-1,Find asset ID P1-ASM-004,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,,1.7530829645693302
+e1045-1,Find error code E1045,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,9.13195894099772
+mttr-2,What does the MTTR maintenance metric measure?,development,keyword,1,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,,1.1164169991388917
+preventive-maintenance-1,How does preventive maintenance work?,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,13.369124964810908
+downtime-1,How can we reduce machine downtime?,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,9.033042006194592
+downtime-1,How can we reduce machine downtime?,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,10.600332985632122
+e1045-1,Find error code E1045,development,hybrid,1,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,10.781874996609986
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,semantic,1,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,8.666292065754533
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,8.317291038110852
+preventive-maintenance-1,How does preventive maintenance work?,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,2.380958991125226
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,,1.0140000376850367
+downtime-1,How can we reduce machine downtime?,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,1.1494590435177088
+e1045-2,Who should I call for E1045?,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,11.194332968443632
+downtime-1,How can we reduce machine downtime?,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,12.016708962619305
+mttr-1,What is MTTR?,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,0.9995000436902046
+mttr-2,What does the MTTR maintenance metric measure?,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,,1.1211250675842166
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,12.817749986425042
+e1045-1,Find error code E1045,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,14.020166941918433
+e1045-2,Who should I call for E1045?,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,8.303374983370304
+e1045-1,Find error code E1045,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,,1.2595829321071506
+e1045-1,Find error code E1045,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,9.917667019180954
+asset-2,Which equipment has identifier P1-ASM-004?,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,0.9551249677315354
+preventive-maintenance-1,How does preventive maintenance work?,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,8.598749991506338
+preventive-maintenance-1,How does preventive maintenance work?,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,10.261457995511591
+e1045-2,Who should I call for E1045?,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,,0.8352500153705478
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,9.18433303013444
+mttr-2,What does the MTTR maintenance metric measure?,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,7.278250064700842
+mttr-1,What is MTTR?,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,7.250458002090454
+asset-1,Find asset ID P1-ASM-004,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,,0.9930409723892808
+asset-2,Which equipment has identifier P1-ASM-004?,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,7.459584041498601
+mttr-1,What is MTTR?,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,8.354249992407858
+asset-1,Find asset ID P1-ASM-004,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,7.526834029704332
+asset-2,Which equipment has identifier P1-ASM-004?,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,9.270832990296185
+downtime-1,How can we reduce machine downtime?,development,semantic,2,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,7.269041030667722
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,keyword,2,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,,1.0136669734492898
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,8.747374988161027
+asset-1,Find asset ID P1-ASM-004,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,8.744374965317547
+mttr-2,What does the MTTR maintenance metric measure?,development,hybrid,2,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,8.949958952143788
+e1045-1,Find error code E1045,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,8.534957887604833
+downtime-1,How can we reduce machine downtime?,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,8.799875038675964
+asset-1,Find asset ID P1-ASM-004,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,7.605207967571914
+downtime-1,How can we reduce machine downtime?,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,1.0834159329533577
+preventive-maintenance-1,How does preventive maintenance work?,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,8.0344999441877
+mttr-2,What does the MTTR maintenance metric measure?,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,9.363749995827675
+e1045-2,Who should I call for E1045?,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,9.344750083982944
+downtime-1,How can we reduce machine downtime?,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,7.709541940130293
+preventive-maintenance-1,How does preventive maintenance work?,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,1.0551250306889415
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,8.418291923590004
+mttr-1,What is MTTR?,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,9.551084018312395
+asset-1,Find asset ID P1-ASM-004,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,,0.8907499723136425
+mttr-1,What is MTTR?,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,9.498832980170846
+mttr-1,What is MTTR?,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,1.4428748982027173
+asset-2,Which equipment has identifier P1-ASM-004?,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,10.53104200400412
+e1045-1,Find error code E1045,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,8.799750008620322
+preventive-maintenance-1,How does preventive maintenance work?,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,13.82200000807643
+mttr-2,What does the MTTR maintenance metric measure?,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,,1.4018750516697764
+mttr-2,What does the MTTR maintenance metric measure?,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,mttr.md,73,1,9.40295890904963
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,,1.1614999966695905
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,8.639290928840637
+e1045-2,Who should I call for E1045?,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,,1.1282499181106687
+e1045-1,Find error code E1045,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,,0.9825410088524222
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,,0.9303339757025242
+asset-1,Find asset ID P1-ASM-004,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,10.04845800343901
+asset-2,Which equipment has identifier P1-ASM-004?,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,10.914792073890567
+downtime-2,How do we keep production equipment running with fewer stoppages?,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,downtime.md,72,1,9.64620802551508
+asset-2,Which equipment has identifier P1-ASM-004?,development,keyword,3,2026-12-31T10:59:44.171637+00:00,5,asset-p1-asm-004.md,76,1,0.9744580602273345
+e1045-2,Who should I call for E1045?,development,semantic,3,2026-12-31T10:59:44.171637+00:00,5,e1045.md,74,1,7.748292060568929
+preventive-maintenance-2,How is routine equipment servicing carried out before a failure?,development,hybrid,3,2026-12-31T10:59:44.171637+00:00,5,preventive-maintenance.md,75,1,9.439916932024062

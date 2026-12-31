@@ -1,0 +1,36 @@
+{
+  "split": "development",
+  "held_out_policy": "Every query in these groups and every paraphrase of the same intent is development-only. No held-out questions are used or created by this experiment.",
+  "groups": [
+    {
+      "id": "downtime",
+      "source": "downtime.md",
+      "evidence": "Reduce machine downtime by monitoring equipment condition",
+      "queries": ["How can we reduce machine downtime?", "How do we keep production equipment running with fewer stoppages?"]
+    },
+    {
+      "id": "mttr",
+      "source": "mttr.md",
+      "evidence": "MTTR means Mean Time To Repair",
+      "queries": ["What is MTTR?", "What does the MTTR maintenance metric measure?"]
+    },
+    {
+      "id": "e1045",
+      "source": "e1045.md",
+      "evidence": "For error code E1045, stop the machine and contact the maintenance supervisor",
+      "queries": ["Find error code E1045", "Who should I call for E1045?"]
+    },
+    {
+      "id": "preventive-maintenance",
+      "source": "preventive-maintenance.md",
+      "evidence": "Preventive maintenance is scheduled inspection and servicing",
+      "queries": ["How does preventive maintenance work?", "How is routine equipment servicing carried out before a failure?"]
+    },
+    {
+      "id": "asset",
+      "source": "asset-p1-asm-004.md",
+      "evidence": "Asset ID P1-ASM-004 identifies the assembly conveyor",
+      "queries": ["Find asset ID P1-ASM-004", "Which equipment has identifier P1-ASM-004?"]
+    }
+  ]
+}
