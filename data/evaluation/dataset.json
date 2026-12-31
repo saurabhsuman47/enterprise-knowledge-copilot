@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "as_of": "2027-01-02T00:00:00+00:00",
+  "sources": [
+    "asset-p1-asm-004.md",
+    "availability.md",
+    "dealer-warranty.md",
+    "downtime.md",
+    "e1045.md",
+    "e2072.md",
+    "mttr.md",
+    "preventive-maintenance.md"
+  ],
+  "evidence": [
+    {
+      "id": "downtime",
+      "source": "downtime.md",
+      "text": "Reduce machine downtime by monitoring equipment condition",
+      "page_number": null,
+      "start_char": 29,
+      "end_char": 86
+    },
+    {
+      "id": "mttr",
+      "source": "mttr.md",
+      "text": "MTTR means Mean Time To Repair",
+      "page_number": null,
+      "start_char": 28,
+      "end_char": 58
+    },
+    {
+      "id": "e1045",
+      "source": "e1045.md",
+      "text": "For error code E1045, stop the machine and contact the maintenance supervisor",
+      "page_number": null,
+      "start_char": 25,
+      "end_char": 102
+    },
+    {
+      "id": "preventive-maintenance",
+      "source": "preventive-maintenance.md",
+      "text": "Preventive maintenance is scheduled inspection and servicing",
+      "page_number": null,
+      "start_char": 36,
+      "end_char": 96
+    },
+    {
+      "id": "asset",
+      "source": "asset-p1-asm-004.md",
+      "text": "Asset ID P1-ASM-004 identifies the assembly conveyor",
+      "page_number": null,
+      "start_char": 18,
+      "end_char": 70
+    },
+    {
+      "id": "e2072-contact",
+      "source": "e2072.md",
+      "text": "For fault E2072, isolate the machine and contact the controls engineer",
+      "page_number": null,
+      "start_char": 24,
+      "end_char": 94
+    },
+    {
+      "id": "e2072-record",
+      "source": "e2072.md",
+      "text": "Record the asset ID, fault timestamp and controller display message in the work order",
+      "page_number": null,
+      "start_char": 96,
+      "end_char": 181
+    },
+    {
+      "id": "warranty-deadline",
+      "source": "dealer-warranty.md",
+      "text": "Dealers must submit a warranty return request within 14 calendar days of replacing a failed part",
+      "page_number": null,
+      "start_char": 27,
+      "end_char": 123
+    },
+    {
+      "id": "warranty-approval",
+      "source": "dealer-warranty.md",
+      "text": "The regional warranty manager approves warranty credit after reviewing the submitted evidence",
+      "page_number": null,
+      "start_char": 188,
+      "end_char": 281
+    },
+    {
+      "id": "availability-formula",
+      "source": "availability.md",
+      "text": "Equipment availability equals planned operating time minus unplanned downtime, divided by planned operating time",
+      "page_number": null,
+      "start_char": 30,
+      "end_char": 142
+    }
+  ],
+  "questions": [
+    {
+      "id": "dev-downtime-1",
+      "split": "development",
+      "question": "How can we reduce machine downtime?",
+      "evidence_ids": [
+        "downtime"
+      ],
+      "expected_facts": [
+        "Reduce machine downtime by monitoring equipment condition"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-downtime-2",
+      "split": "development",
+      "question": "How do we keep production equipment running with fewer stoppages?",
+      "evidence_ids": [
+        "downtime"
+      ],
+      "expected_facts": [
+        "Reduce machine downtime by monitoring equipment condition"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-mttr-1",
+      "split": "development",
+      "question": "What is MTTR?",
+      "evidence_ids": [
+        "mttr"
+      ],
+      "expected_facts": [
+        "MTTR means Mean Time To Repair"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-mttr-2",
+      "split": "development",
+      "question": "What does the MTTR maintenance metric measure?",
+      "evidence_ids": [
+        "mttr"
+      ],
+      "expected_facts": [
+        "MTTR means Mean Time To Repair"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-e1045-1",
+      "split": "development",
+      "question": "Find error code E1045",
+      "evidence_ids": [
+        "e1045"
+      ],
+      "expected_facts": [
+        "For error code E1045, stop the machine and contact the maintenance supervisor"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-e1045-2",
+      "split": "development",
+      "question": "Who should I call for E1045?",
+      "evidence_ids": [
+        "e1045"
+      ],
+      "expected_facts": [
+        "For error code E1045, stop the machine and contact the maintenance supervisor"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-preventive-maintenance-1",
+      "split": "development",
+      "question": "How does preventive maintenance work?",
+      "evidence_ids": [
+        "preventive-maintenance"
+      ],
+      "expected_facts": [
+        "Preventive maintenance is scheduled inspection and servicing"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-preventive-maintenance-2",
+      "split": "development",
+      "question": "How is routine equipment servicing carried out before a failure?",
+      "evidence_ids": [
+        "preventive-maintenance"
+      ],
+      "expected_facts": [
+        "Preventive maintenance is scheduled inspection and servicing"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-asset-1",
+      "split": "development",
+      "question": "Find asset ID P1-ASM-004",
+      "evidence_ids": [
+        "asset"
+      ],
+      "expected_facts": [
+        "Asset ID P1-ASM-004 identifies the assembly conveyor"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-asset-2",
+      "split": "development",
+      "question": "Which equipment has identifier P1-ASM-004?",
+      "evidence_ids": [
+        "asset"
+      ],
+      "expected_facts": [
+        "Asset ID P1-ASM-004 identifies the assembly conveyor"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-multi-source",
+      "split": "development",
+      "question": "For E1045, who should I contact, and what does MTTR stand for?",
+      "evidence_ids": [
+        "e1045",
+        "mttr"
+      ],
+      "expected_facts": [
+        "contact the maintenance supervisor",
+        "Mean Time To Repair"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "dev-unanswerable",
+      "split": "development",
+      "question": "What is the restart password for fault E1045?",
+      "evidence_ids": [],
+      "expected_facts": [],
+      "abstain": true
+    },
+    {
+      "id": "held-e2072-contact",
+      "split": "held_out",
+      "question": "Who should handle fault E2072?",
+      "evidence_ids": [
+        "e2072-contact"
+      ],
+      "expected_facts": [
+        "controls engineer"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "held-e2072-record",
+      "split": "held_out",
+      "question": "Which details go in the work order for E2072?",
+      "evidence_ids": [
+        "e2072-record"
+      ],
+      "expected_facts": [
+        "asset ID",
+        "fault timestamp",
+        "controller display message"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "held-warranty-deadline",
+      "split": "held_out",
+      "question": "How long does a dealer have to submit a warranty return?",
+      "evidence_ids": [
+        "warranty-deadline"
+      ],
+      "expected_facts": [
+        "14 calendar days"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "held-warranty-approval",
+      "split": "held_out",
+      "question": "Who approves a warranty credit?",
+      "evidence_ids": [
+        "warranty-approval"
+      ],
+      "expected_facts": [
+        "regional warranty manager"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "held-availability",
+      "split": "held_out",
+      "question": "How do we calculate equipment availability?",
+      "evidence_ids": [
+        "availability-formula"
+      ],
+      "expected_facts": [
+        "planned operating time minus unplanned downtime",
+        "divided by planned operating time"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "held-multi-source",
+      "split": "held_out",
+      "question": "For E2072, who handles the fault, and how is availability calculated?",
+      "evidence_ids": [
+        "e2072-contact",
+        "availability-formula"
+      ],
+      "expected_facts": [
+        "controls engineer",
+        "planned operating time minus unplanned downtime",
+        "divided by planned operating time"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "held-unanswerable-torque",
+      "split": "held_out",
+      "question": "What torque should be used on the assembly conveyor drive bolts?",
+      "evidence_ids": [],
+      "expected_facts": [],
+      "abstain": true
+    },
+    {
+      "id": "held-unanswerable-threshold",
+      "split": "held_out",
+      "question": "What is the required equipment availability percentage target?",
+      "evidence_ids": [],
+      "expected_facts": [],
+      "abstain": true
+    }
+  ],
+  "source_sha256": {
+    "asset-p1-asm-004.md": "93fbee717c70b132632c1bf57ff7decb91a34d247e6a84e764486c6b889e601f",
+    "availability.md": "a25306c3140c2cc5260bfce86ccfe288946b1b6264ed05cec49c39393ef1f5ee",
+    "dealer-warranty.md": "c6cd0420c32a15db00b9bf2e78e670e3cb54ada7a90a1dff833fe0f551c79f57",
+    "downtime.md": "8bd76458f92b1a3a4d289adef397b4550dfa4165b27a586a0fa41d2ffd4c9ba0",
+    "e1045.md": "0996f8f5f6f5e3e312168e455fbba23ef95f45c4be9f36f4a3b43205637980a0",
+    "e2072.md": "9452b4853397b73d3cfbcf9d7712e1e05bddd8bef44bf8bcef7e7a4a5722ab22",
+    "mttr.md": "ae56254017a43711edcb99ceaf7cc7448745234d94d8b516e416fa2465a9265a",
+    "preventive-maintenance.md": "aa84fc25e5bc0f4dd00ea16847ace56d179b15d3eb8e89b50b08374c6f110f3d"
+  }
+}

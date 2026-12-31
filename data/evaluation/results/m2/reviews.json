@@ -1,0 +1,146 @@
+{
+  "method": "Manual review of returned answer text against the exact cited passages. Failed chat responses count as incorrect answers; their unseen raw completions are not scored for claim support.",
+  "reviews": {
+    "dev-downtime-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        },
+        {
+          "supported": false
+        },
+        {
+          "supported": false
+        },
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        },
+        {
+          "supported": false
+        }
+      ],
+      "note": "Core answer is correct. Three expanded claims add details not stated by their cited passages: most-frequently-needed inventory, a weekly reliability meeting, and using the KPI to identify trends."
+    },
+    "dev-downtime-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        }
+      ],
+      "note": "Accepted answer covers the required facts and its cited claims are supported."
+    },
+    "dev-mttr-1": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "dev-mttr-2": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "dev-e1045-1": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "dev-e1045-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Accepted answer covers the required facts and its cited claims are supported."
+    },
+    "dev-preventive-maintenance-1": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "dev-preventive-maintenance-2": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "dev-asset-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Accepted answer covers the required facts and its cited claims are supported."
+    },
+    "dev-asset-2": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "dev-multi-source": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        }
+      ],
+      "note": "Accepted answer covers the required facts and its cited claims are supported."
+    },
+    "held-e2072-contact": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "held-e2072-record": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "held-warranty-deadline": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Accepted answer covers the required facts and its cited claims are supported."
+    },
+    "held-warranty-approval": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Accepted answer covers the required facts and its cited claims are supported."
+    },
+    "held-availability": {
+      "answer_correct": false,
+      "claims": [],
+      "note": "The chat request failed validation; no answer was returned to the caller."
+    },
+    "held-multi-source": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        }
+      ],
+      "note": "Accepted answer covers the required facts and its cited claims are supported."
+    }
+  }
+}

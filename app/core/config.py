@@ -19,6 +19,8 @@ class Settings(BaseSettings):
     llm_model: str | None = None
     llm_endpoint: str | None = None
     llm_api_key: SecretStr | None = None
+    llm_context_limit: int | None = Field(default=None, ge=1)
+    llm_token_encoding: str | None = None
     llm_output_limit: int = Field(default=512, ge=1)
     llm_timeout_seconds: float = Field(default=30.0, gt=0)
     llm_max_retries: int = Field(default=2, ge=0, le=5)

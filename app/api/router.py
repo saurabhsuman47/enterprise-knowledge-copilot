@@ -3,7 +3,12 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, Form, UploadFile
 from pydantic import AwareDatetime
 
-from app.api.dependencies import get_document_controller, get_search_controller
+from app.api.dependencies import (
+    get_chat_controller,
+    get_document_controller,
+    get_search_controller,
+)
+from app.api.v1.chat import ChatController, ChatRequest
 from app.api.v1.documents import DocumentController
 from app.api.v1.search import SearchController, SearchRequest
 
@@ -32,3 +37,11 @@ def search(
     controller: SearchController = Depends(get_search_controller),
 ):
     return controller.search(request)
+
+
+@api_router.post("/chat", tags=["Chat"])
+def chat(
+    request: ChatRequest,
+    controller: ChatController = Depends(get_chat_controller),
+):
+    return controller.chat(request)

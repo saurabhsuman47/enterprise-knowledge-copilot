@@ -1,5 +1,7 @@
 from collections.abc import Callable
 
+from app.services.generation.prompts.rag_prompt import build_rag_prompt
+
 
 class ContextBuilder:
     def __init__(
@@ -30,7 +32,10 @@ class ContextBuilder:
             - self.answer_token_limit
             - self.prompt_overhead_tokens
         )
-        if self.count_tokens(f"{instructions}\n\n{question}\n\n") > available:
+        if (
+            self.count_tokens(f"{instructions}\n\n{build_rag_prompt(question, '')}")
+            > available
+        ):
             return "", {}
 
         passages: list[str] = []
@@ -53,7 +58,7 @@ class ContextBuilder:
             )
             passage = f"[{source_id}]\n{metadata}{chunk['content']}"
             proposed = "\n\n".join([*passages, passage])
-            prompt = f"{instructions}\n\n{question}\n\n{proposed}"
+            prompt = f"{instructions}\n\n{build_rag_prompt(question, proposed)}"
             if self.count_tokens(prompt) > available:
                 continue
 

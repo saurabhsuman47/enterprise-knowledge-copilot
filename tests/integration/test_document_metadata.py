@@ -12,12 +12,16 @@ from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from app.api.dependencies import get_context_builder, get_llm_provider
 from app.infrastructure.database.connection import Base, engine, get_db
 from app.infrastructure.database.models import Document, DocumentChunk
+from app.infrastructure.llm.llm_provider import LLMProvider
 from app.infrastructure.repository.postgres_document_repository import (
     PostgresDocumentRepository,
 )
 from app.main import app
+from app.services.generation.context_builder import ContextBuilder
+from app.services.generation.prompts.rag_prompt import FALLBACK_ANSWER
 from app.services.ingestion import service as ingestion
 from app.services.retrieval import semantic_search as semantic
 from app.services.retrieval import service as retrieval
@@ -222,6 +226,107 @@ def test_pdf_upload_keeps_page_local_offsets(db, monkeypatch):
         assert second["end_char"] == len(page_text.rstrip())
         overlap = page_text[second["start_char"] : first["end_char"]]
         assert len(overlap.split()) == 30
+
+
+def test_upload_search_and_chat_cite_the_uploaded_pdf(db, monkeypatch):
+    class DeterministicProvider(LLMProvider):
+        def __init__(self):
+            self.prompts = []
+            self.answer = "Employees can carry five unused leave days [S1]."
+
+        def generate(self, system_prompt: str, user_prompt: str) -> str:
+            self.prompts.append((system_prompt, user_prompt))
+            return self.answer
+
+    with pymupdf.open() as pdf:
+        pdf.new_page()
+        pdf.new_page().insert_text(
+            (72, 72), "Employees can carry five unused leave days into January."
+        )
+        data = pdf.tobytes()
+
+    provider = DeterministicProvider()
+    monkeypatch.setitem(app.dependency_overrides, get_db, lambda: db)
+    monkeypatch.setitem(app.dependency_overrides, get_llm_provider, lambda: provider)
+    monkeypatch.setitem(
+        app.dependency_overrides,
+        get_context_builder,
+        lambda: ContextBuilder(lambda text: len(text.split()), 4096, 256, 16),
+    )
+    monkeypatch.setattr(
+        ingestion, "generate_embeddings", lambda texts: [VECTOR] * len(texts)
+    )
+    monkeypatch.setattr(semantic, "generate_embedding", lambda query: VECTOR)
+
+    with TestClient(app) as client:
+        upload = client.post(
+            "/api/v1/documents/upload",
+            files={"file": ("leave-policy.pdf", data, "application/pdf")},
+        )
+        assert upload.status_code == 200
+        document_id = upload.json()["document_id"]
+
+        search = client.post(
+            "/api/v1/search",
+            json={
+                "query": "How much holiday rolls over?",
+                "mode": "hybrid",
+                "top_k": 3,
+            },
+        )
+        assert search.status_code == 200
+        passage = search.json()["results"][0]
+        assert passage["document_id"] == document_id
+        assert passage["page_number"] == 2
+
+        chat = client.post(
+            "/api/v1/chat",
+            json={"question": "How much holiday rolls over?", "top_k": 3},
+        )
+        assert chat.status_code == 200, chat.text
+        assert chat.json()["answer"] == provider.answer
+        assert chat.json()["retrieval_strategy"] == "hybrid"
+        assert chat.json()["sources"] == [
+            {
+                "source_id": "S1",
+                **{
+                    key: passage[key]
+                    for key in (
+                        "chunk_id",
+                        "document_id",
+                        "logical_document_id",
+                        "version",
+                        "filename",
+                        "page_number",
+                        "start_char",
+                        "end_char",
+                        "chunk_index",
+                        "content",
+                    )
+                },
+            }
+        ]
+        assert passage["content"] in provider.prompts[0][1]
+
+        provider.answer = "Employees can carry ten days [S9]."
+        bad = client.post(
+            "/api/v1/chat", json={"question": "How much holiday rolls over?"}
+        )
+        assert bad.status_code == 502
+        assert bad.json()["detail"] == "LLM response could not be used"
+
+        calls_before = len(provider.prompts)
+        before_upload = (
+            datetime.fromisoformat(passage["effective_from"]) - timedelta(seconds=1)
+        ).isoformat()
+        absent = client.post(
+            "/api/v1/chat",
+            json={"question": "How much holiday rolls over?", "as_of": before_upload},
+        )
+        assert absent.status_code == 200
+        assert absent.json()["answer"] == FALLBACK_ANSWER
+        assert absent.json()["sources"] == []
+        assert len(provider.prompts) == calls_before
 
 
 @pytest.mark.parametrize("start, end", [(None, 9), (0, None), (-1, 8), (0, 8)])
