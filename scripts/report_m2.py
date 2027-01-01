@@ -8,9 +8,9 @@ from statistics import median
 import tiktoken
 
 from app.core.config import get_settings
-from app.services.evaluation.service import summarize_answers
-from app.services.generation.context_builder import ContextBuilder
-from app.services.generation.prompts.rag_prompt import SYSTEM_PROMPT, build_rag_prompt
+from app.service.evaluation.service import summarize_answers
+from app.service.generation.context_builder import ContextBuilder
+from app.service.generation.prompt.rag_prompt import SYSTEM_PROMPT, build_rag_prompt
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_RESULTS = ROOT / "data/evaluation/results/m2"

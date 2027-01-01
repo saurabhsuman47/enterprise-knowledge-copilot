@@ -17,16 +17,17 @@ from app.api.dependencies import get_context_builder
 from app.core.config import get_settings
 from app.infrastructure.database.connection import Base, engine
 from app.infrastructure.database.models import Document, DocumentChunk
-from app.infrastructure.llm.providers.openai_provider import OpenAIProvider
+from app.infrastructure.llm.provider.openai_provider import OpenAIProvider
 from app.infrastructure.repository.postgres_document_repository import PostgresDocumentRepository
-from app.services.embeddings.service import count_tokens, generate_embeddings, get_embedding_model
-from app.services.evaluation.metrics import score_retrieval
-from app.services.evaluation.service import summarize_retrieval
-from app.services.generation.service import RAGService
-from app.services.ingestion.chunking import chunk_spans
-from app.services.ingestion.parsers import get_parser
-from app.services.ingestion.service import IngestionService
-from app.services.retrieval.service import RetrievalService
+from app.service.embedding.service import count_tokens, generate_embeddings, get_embedding_model
+from app.service.evaluation.metrics import score_retrieval
+from app.service.evaluation.service import summarize_retrieval
+from app.service.generation.citation_validator import InvalidCitationError
+from app.orch.rag import RAGService
+from app.service.ingestion.chunking import chunk_spans
+from app.service.ingestion.parser import get_parser
+from app.service.ingestion.service import IngestionService
+from app.service.retrieval.service import RetrievalService
 
 ROOT = Path(__file__).resolve().parents[1]
 DATASET = ROOT / "data/evaluation/dataset.json"
@@ -42,24 +43,27 @@ def write_json(path: Path, value) -> None:
     path.write_text(json.dumps(value, indent=2, default=convert, ensure_ascii=False) + "\n")
 
 
-def load_dataset() -> dict:
-    dataset = json.loads(DATASET.read_text())
+def load_dataset(dataset_path: Path = DATASET) -> dict:
+    dataset = json.loads(dataset_path.read_text())
     assert len(dataset["questions"]) >= 20
     for source, expected_hash in dataset["source_sha256"].items():
-        path = DATASET.parent / "sources" / source
+        path = dataset_path.parent / "sources" / source
         assert hashlib.sha256(path.read_bytes()).hexdigest() == expected_hash, source
     for label in dataset["evidence"]:
-        content = (DATASET.parent / "sources" / label["source"]).read_text()
+        content = (dataset_path.parent / "sources" / label["source"]).read_text()
         assert content[label["start_char"] : label["end_char"]] == label["text"]
     return dataset
 
 
-def rechunk(db: Session, documents: dict[str, dict], size: int, overlap: int) -> int:
+def rechunk(
+    db: Session, documents: dict[str, dict], size: int, overlap: int,
+    dataset_path: Path = DATASET,
+) -> int:
     ids = [UUID(item["document_id"]) for item in documents.values()]
     db.execute(delete(DocumentChunk).where(DocumentChunk.doc_id.in_(ids)))
     total = 0
     for filename, saved in documents.items():
-        data = (DATASET.parent / "sources" / filename).read_bytes()
+        data = (dataset_path.parent / "sources" / filename).read_bytes()
         parsed = get_parser(filename).parse(filename, data)
         chunks = []
         metadata = []
@@ -162,6 +166,10 @@ def evaluate_chat(
                 }
                 for source in response["sources"]
             ]
+        except InvalidCitationError as exc:
+            row["error"] = {"type": type(exc).__name__, "message": str(exc)}
+            row["raw_answer"] = exc.raw_answer
+            row["source_map"] = exc.source_map
         except Exception as exc:
             row["error"] = {"type": type(exc).__name__, "message": str(exc)}
         row["elapsed_ms"] = round((perf_counter() - started) * 1000, 2)
@@ -174,18 +182,31 @@ def evaluate_chat(
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "data/evaluation/results/m2")
+    parser.add_argument("--dataset", type=Path, default=DATASET)
     parser.add_argument("--retrieval-only", action="store_true")
     parser.add_argument("--chat-only", action="store_true")
     parser.add_argument("--delay-seconds", type=float, default=6.1)
+    parser.add_argument("--question-id", action="append", default=[])
     args = parser.parse_args()
     if args.retrieval_only and args.chat_only:
         parser.error("Choose only one of --retrieval-only and --chat-only")
+    if args.question_id and not args.chat_only:
+        parser.error("--question-id is only for --chat-only diagnostics")
     if args.chat_only and (args.output / "answers.json").exists():
         parser.error("Chat results already exist; choose a fresh --output directory")
     if not args.chat_only and (args.output / "config.json").exists():
         parser.error("Retrieval results already exist; choose a fresh --output directory")
     args.output.mkdir(parents=True, exist_ok=True)
-    dataset = load_dataset()
+    dataset_path = args.dataset.resolve()
+    dataset = load_dataset(dataset_path)
+    if args.question_id:
+        selected = set(args.question_id)
+        unknown = selected - {question["id"] for question in dataset["questions"]}
+        if unknown:
+            parser.error(f"Unknown question IDs: {', '.join(sorted(unknown))}")
+        dataset["questions"] = [
+            question for question in dataset["questions"] if question["id"] in selected
+        ]
     cutoff = datetime.fromisoformat(dataset["as_of"])
     get_embedding_model()
     schema = "m2_eval_" + uuid4().hex
@@ -198,7 +219,7 @@ def main() -> None:
             repository = PostgresDocumentRepository(db)
             if args.chat_only:
                 config = json.loads((args.output / "config.json").read_text())
-                assert config["dataset_sha256"] == hashlib.sha256(DATASET.read_bytes()).hexdigest()
+                assert config["dataset_sha256"] == hashlib.sha256(dataset_path.read_bytes()).hexdigest()
                 labels = json.loads((args.output / "labels.json").read_text())
                 documents = {}
                 for label in labels.values():
@@ -214,7 +235,7 @@ def main() -> None:
                         effective_from=datetime.fromisoformat("2027-01-01T00:00:00+00:00"),
                     ))
                 db.commit()
-                rechunk(db, documents, config["chosen_chunk_size"], config["chosen_overlap"])
+                rechunk(db, documents, config["chosen_chunk_size"], config["chosen_overlap"], dataset_path)
                 retrieval = RetrievalService(repository)
                 rag = RAGService(retrieval, OpenAIProvider.from_settings(), get_context_builder())
                 answers = evaluate_chat(rag, dataset["questions"], labels, cutoff, args.delay_seconds)
@@ -224,7 +245,7 @@ def main() -> None:
             ingestion = IngestionService(repository)
             documents = {
                 filename: ingestion.ingest_document(
-                    filename, (DATASET.parent / "sources" / filename).read_bytes()
+                    filename, (dataset_path.parent / "sources" / filename).read_bytes()
                 )
                 for filename in dataset["sources"]
             }
@@ -241,25 +262,25 @@ def main() -> None:
             retrieval = RetrievalService(repository)
             runs = []
             for size in (128, 200):
-                count = rechunk(db, documents, size, 30)
+                count = rechunk(db, documents, size, 30, dataset_path)
                 part = retrieve_split(retrieval, dataset["questions"], labels, "development", size, 30, cutoff)
                 runs.extend(part)
                 print(f"development {size}/30: {count} chunks, hybrid {summarize_retrieval([r for r in part if r['mode'] == 'hybrid'])}", flush=True)
             first = [run for run in runs if run["chunk_size"] == 128]
             second = [run for run in runs if run["chunk_size"] == 200]
             winning_size = 128 if metric_key(first) >= metric_key(second) else 200
-            count = rechunk(db, documents, winning_size, 0)
+            count = rechunk(db, documents, winning_size, 0, dataset_path)
             no_overlap = retrieve_split(retrieval, dataset["questions"], labels, "development", winning_size, 0, cutoff)
             runs.extend(no_overlap)
             overlap_runs = [r for r in runs if r["chunk_size"] == winning_size and r["chunk_overlap"] == 30]
             winning_overlap = 0 if metric_key(no_overlap) > metric_key(overlap_runs) else 30
             if winning_overlap == 30:
-                count = rechunk(db, documents, winning_size, 30)
+                count = rechunk(db, documents, winning_size, 30, dataset_path)
             held = retrieve_split(retrieval, dataset["questions"], labels, "held_out", winning_size, winning_overlap, cutoff)
             runs.extend(held)
             write_json(args.output / "retrieval.json", runs)
             config = {
-                "dataset_sha256": hashlib.sha256(DATASET.read_bytes()).hexdigest(),
+                "dataset_sha256": hashlib.sha256(dataset_path.read_bytes()).hexdigest(),
                 "cutoff": cutoff.isoformat(),
                 "embedding_model": get_settings().embedding_model,
                 "llm_model": get_settings().llm_model,

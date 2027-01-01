@@ -1,0 +1,317 @@
+[
+  {
+    "question_id": "dev-mttr-1",
+    "split": "development",
+    "question": "What is MTTR?",
+    "expected_facts": [
+      "MTTR means Mean Time To Repair"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "MTTR means Mean Time To Repair. [S1]  \nIt measures the average time needed to restore failed equipment to operating condition. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 2,
+          "document_id": "638f58f9-c3fa-4cf6-ba04-d1050f9709db",
+          "logical_document_id": "a9d0170a-4e7f-4e4c-97c1-70010f707cc1",
+          "version": 1,
+          "filename": "mttr.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 307,
+          "chunk_index": 0,
+          "content": "# Maintenance KPI glossary\n\nMTTR means Mean Time To Repair. It measures the average time needed to restore failed equipment to operating condition. Calculate MTTR by dividing total repair duration by the number of completed repairs over the same reporting period. Use consistent start and finish timestamps."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "mttr"
+        ]
+      }
+    ],
+    "elapsed_ms": 948.82
+  },
+  {
+    "question_id": "dev-mttr-2",
+    "split": "development",
+    "question": "What does the MTTR maintenance metric measure?",
+    "expected_facts": [
+      "MTTR means Mean Time To Repair"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "MTTR measures the average time needed to restore failed equipment to operating condition. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 2,
+          "document_id": "638f58f9-c3fa-4cf6-ba04-d1050f9709db",
+          "logical_document_id": "a9d0170a-4e7f-4e4c-97c1-70010f707cc1",
+          "version": 1,
+          "filename": "mttr.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 307,
+          "chunk_index": 0,
+          "content": "# Maintenance KPI glossary\n\nMTTR means Mean Time To Repair. It measures the average time needed to restore failed equipment to operating condition. Calculate MTTR by dividing total repair duration by the number of completed repairs over the same reporting period. Use consistent start and finish timestamps."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "mttr"
+        ]
+      }
+    ],
+    "elapsed_ms": 492.74
+  },
+  {
+    "question_id": "dev-e1045-1",
+    "split": "development",
+    "question": "Find error code E1045",
+    "expected_facts": [
+      "For error code E1045, stop the machine and contact the maintenance supervisor"
+    ],
+    "expected_abstention": false,
+    "error": {
+      "type": "InvalidCitationError",
+      "message": "The answer contains an uncited statement"
+    },
+    "raw_answer": "For error code E1045, stop the machine and contact the maintenance supervisor. Record the equipment identifier and fault timestamp. Only authorized maintenance personnel may inspect the fault and approve a restart. [S1]",
+    "source_map": {
+      "S1": {
+        "chunk_id": 3,
+        "document_id": "43d24147-f7cd-4f0d-83e0-b7a72045713a",
+        "logical_document_id": "8818d450-db87-4b21-b879-3b6dac9f75aa",
+        "version": 1,
+        "filename": "e1045.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 287,
+        "chunk_index": 0,
+        "content": "# Equipment fault E1045\n\nFor error code E1045, stop the machine and contact the maintenance supervisor. Record the equipment identifier and fault timestamp. Only authorized maintenance personnel may inspect the fault and approve a restart. This instruction applies specifically to E1045."
+      },
+      "S2": {
+        "chunk_id": 6,
+        "document_id": "33ee9766-0f7b-49d1-b66d-2e3eea17036f",
+        "logical_document_id": "a6edd07c-aa64-4cfb-bdb7-3dd3ca91c805",
+        "version": 1,
+        "filename": "e2072.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 1107,
+        "chunk_index": 0,
+        "content": "# Controls fault E2072\n\nFor fault E2072, isolate the machine and contact the controls engineer. Record the asset ID, fault timestamp and controller display message in the work order. The controls engineer must approve a restart after inspection.\n\nThe operator should preserve the controller display before clearing any alarms. The shift lead should confirm that the affected line is identified in the production log. Maintenance personnel should check that the machine is isolated before opening the control cabinet. A reset attempt must not erase the original fault message from the work order. If the fault recurs after an approved restart, create a follow-up work order linked to the original incident. Record which checks were completed and which were deferred. The maintenance supervisor reviews recurring faults during the weekly reliability meeting.\n\nThe controls engineer compares the controller event history with the operator's fault timestamp. The work order should include enough detail to associate the event with the correct machine, even when several similar machines share a production line."
+      },
+      "S3": {
+        "chunk_id": 5,
+        "document_id": "ac39da85-fdfa-4361-a1da-8f4c1215dae2",
+        "logical_document_id": "a29b74cb-326d-4801-85e8-61bd1947c027",
+        "version": 1,
+        "filename": "asset-p1-asm-004.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 311,
+        "chunk_index": 0,
+        "content": "# Asset register\n\nAsset ID P1-ASM-004 identifies the assembly conveyor in Plant 1. The assembly maintenance team owns this equipment record. Record inspections, repairs and replacement parts against this exact asset identifier. Confirm the full identifier on the machine nameplate before selecting a work order."
+      },
+      "S4": {
+        "chunk_id": 8,
+        "document_id": "ca85f250-ad38-4d0a-8fa5-3569a2654ff5",
+        "logical_document_id": "3809566c-fa13-49f9-a298-e3656423df41",
+        "version": 1,
+        "filename": "dealer-warranty.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 1157,
+        "chunk_index": 0,
+        "content": "# Dealer warranty returns\n\nDealers must submit a warranty return request within 14 calendar days of replacing a failed part. Attach the asset ID, failure date and replacement part number. The regional warranty manager approves warranty credit after reviewing the submitted evidence.\n\nThe dealer should keep the removed component available until the request has been reviewed. The request record should identify the site and the service technician who performed the replacement. If photographs are available, attach views that show the failed area and the part label. Record the serial number exactly as printed on the component. A shipping receipt may be added after the initial request, but the initial request must contain enough information to identify the asset and replacement. The dealer should retain a copy of the decision with the service case.\n\nWarranty staff compare the submitted dates with the repair record and confirm that the part number matches the service case. The review should distinguish a replacement performed for a verified failure from a preventive replacement. When evidence is incomplete, the reviewer requests the missing record"
+      },
+      "S5": {
+        "chunk_id": 1,
+        "document_id": "4055de2e-4738-4d16-ad4f-3fde9822ff03",
+        "logical_document_id": "8ff7c776-0ab3-4280-9d0e-855cb892eb4f",
+        "version": 1,
+        "filename": "downtime.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 324,
+        "chunk_index": 0,
+        "content": "# Reducing machine downtime\n\nReduce machine downtime by monitoring equipment condition, investigating recurring faults and keeping critical spare parts available. Review unplanned production stoppages each week. Assign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions."
+      }
+    },
+    "elapsed_ms": 586.25
+  },
+  {
+    "question_id": "held-e2072-contact",
+    "split": "held_out",
+    "question": "Who should handle fault E2072?",
+    "expected_facts": [
+      "controls engineer"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The controls engineer should be contacted to handle fault E2072. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 6,
+          "document_id": "33ee9766-0f7b-49d1-b66d-2e3eea17036f",
+          "logical_document_id": "a6edd07c-aa64-4cfb-bdb7-3dd3ca91c805",
+          "version": 1,
+          "filename": "e2072.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1107,
+          "chunk_index": 0,
+          "content": "# Controls fault E2072\n\nFor fault E2072, isolate the machine and contact the controls engineer. Record the asset ID, fault timestamp and controller display message in the work order. The controls engineer must approve a restart after inspection.\n\nThe operator should preserve the controller display before clearing any alarms. The shift lead should confirm that the affected line is identified in the production log. Maintenance personnel should check that the machine is isolated before opening the control cabinet. A reset attempt must not erase the original fault message from the work order. If the fault recurs after an approved restart, create a follow-up work order linked to the original incident. Record which checks were completed and which were deferred. The maintenance supervisor reviews recurring faults during the weekly reliability meeting.\n\nThe controls engineer compares the controller event history with the operator's fault timestamp. The work order should include enough detail to associate the event with the correct machine, even when several similar machines share a production line."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "e2072-contact",
+          "e2072-record"
+        ]
+      }
+    ],
+    "elapsed_ms": 605.23
+  },
+  {
+    "question_id": "held-e2072-record",
+    "split": "held_out",
+    "question": "Which details go in the work order for E2072?",
+    "expected_facts": [
+      "asset ID",
+      "fault timestamp",
+      "controller display message"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The work order must record the asset ID. [S3]  \nIt must include the fault timestamp. [S3]  \nIt must contain the controller display message. [S3]  \nThe restart approval from the controls engineer should be documented. [S3]  \nIf a reset is attempted, the original fault message must be preserved in the work order. [S3]  \nWhen a follow‑up work order is needed, it must be linked to the original incident and record which checks were completed and which were deferred. [S3]",
+      "sources": [
+        {
+          "source_id": "S3",
+          "chunk_id": 6,
+          "document_id": "33ee9766-0f7b-49d1-b66d-2e3eea17036f",
+          "logical_document_id": "a6edd07c-aa64-4cfb-bdb7-3dd3ca91c805",
+          "version": 1,
+          "filename": "e2072.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1107,
+          "chunk_index": 0,
+          "content": "# Controls fault E2072\n\nFor fault E2072, isolate the machine and contact the controls engineer. Record the asset ID, fault timestamp and controller display message in the work order. The controls engineer must approve a restart after inspection.\n\nThe operator should preserve the controller display before clearing any alarms. The shift lead should confirm that the affected line is identified in the production log. Maintenance personnel should check that the machine is isolated before opening the control cabinet. A reset attempt must not erase the original fault message from the work order. If the fault recurs after an approved restart, create a follow-up work order linked to the original incident. Record which checks were completed and which were deferred. The maintenance supervisor reviews recurring faults during the weekly reliability meeting.\n\nThe controls engineer compares the controller event history with the operator's fault timestamp. The work order should include enough detail to associate the event with the correct machine, even when several similar machines share a production line."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S3",
+        "valid": true,
+        "evidence_ids": [
+          "e2072-contact",
+          "e2072-record"
+        ]
+      }
+    ],
+    "elapsed_ms": 1129.68
+  },
+  {
+    "question_id": "held-availability",
+    "split": "held_out",
+    "question": "How do we calculate equipment availability?",
+    "expected_facts": [
+      "planned operating time minus unplanned downtime",
+      "divided by planned operating time"
+    ],
+    "expected_abstention": false,
+    "error": {
+      "type": "InvalidCitationError",
+      "message": "The answer contains an uncited statement"
+    },
+    "raw_answer": "Equipment availability is calculated by taking planned operating time, subtracting unplanned downtime, and dividing by the planned operating time.  \nThe result is reported as a percentage for each calendar month.  \nScheduled shutdowns are excluded from the planned operating time. [S1]",
+    "source_map": {
+      "S1": {
+        "chunk_id": 10,
+        "document_id": "d74efbf2-0dcd-4ccf-a900-81129da2853b",
+        "logical_document_id": "5c9c32ac-8add-411e-bf7e-e26ac3f9391b",
+        "version": 1,
+        "filename": "availability.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 259,
+        "chunk_index": 0,
+        "content": "# Equipment availability KPI\n\nEquipment availability equals planned operating time minus unplanned downtime, divided by planned operating time. Exclude scheduled shutdowns from planned operating time. Report the metric as a percentage for each calendar month."
+      },
+      "S2": {
+        "chunk_id": 2,
+        "document_id": "638f58f9-c3fa-4cf6-ba04-d1050f9709db",
+        "logical_document_id": "a9d0170a-4e7f-4e4c-97c1-70010f707cc1",
+        "version": 1,
+        "filename": "mttr.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 307,
+        "chunk_index": 0,
+        "content": "# Maintenance KPI glossary\n\nMTTR means Mean Time To Repair. It measures the average time needed to restore failed equipment to operating condition. Calculate MTTR by dividing total repair duration by the number of completed repairs over the same reporting period. Use consistent start and finish timestamps."
+      },
+      "S3": {
+        "chunk_id": 1,
+        "document_id": "4055de2e-4738-4d16-ad4f-3fde9822ff03",
+        "logical_document_id": "8ff7c776-0ab3-4280-9d0e-855cb892eb4f",
+        "version": 1,
+        "filename": "downtime.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 324,
+        "chunk_index": 0,
+        "content": "# Reducing machine downtime\n\nReduce machine downtime by monitoring equipment condition, investigating recurring faults and keeping critical spare parts available. Review unplanned production stoppages each week. Assign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions."
+      },
+      "S4": {
+        "chunk_id": 8,
+        "document_id": "ca85f250-ad38-4d0a-8fa5-3569a2654ff5",
+        "logical_document_id": "3809566c-fa13-49f9-a298-e3656423df41",
+        "version": 1,
+        "filename": "dealer-warranty.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 1157,
+        "chunk_index": 0,
+        "content": "# Dealer warranty returns\n\nDealers must submit a warranty return request within 14 calendar days of replacing a failed part. Attach the asset ID, failure date and replacement part number. The regional warranty manager approves warranty credit after reviewing the submitted evidence.\n\nThe dealer should keep the removed component available until the request has been reviewed. The request record should identify the site and the service technician who performed the replacement. If photographs are available, attach views that show the failed area and the part label. Record the serial number exactly as printed on the component. A shipping receipt may be added after the initial request, but the initial request must contain enough information to identify the asset and replacement. The dealer should retain a copy of the decision with the service case.\n\nWarranty staff compare the submitted dates with the repair record and confirm that the part number matches the service case. The review should distinguish a replacement performed for a verified failure from a preventive replacement. When evidence is incomplete, the reviewer requests the missing record"
+      },
+      "S5": {
+        "chunk_id": 3,
+        "document_id": "43d24147-f7cd-4f0d-83e0-b7a72045713a",
+        "logical_document_id": "8818d450-db87-4b21-b879-3b6dac9f75aa",
+        "version": 1,
+        "filename": "e1045.md",
+        "page_number": null,
+        "start_char": 0,
+        "end_char": 287,
+        "chunk_index": 0,
+        "content": "# Equipment fault E1045\n\nFor error code E1045, stop the machine and contact the maintenance supervisor. Record the equipment identifier and fault timestamp. Only authorized maintenance personnel may inspect the fault and approve a restart. This instruction applies specifically to E1045."
+      }
+    },
+    "elapsed_ms": 761.27
+  }
+]

@@ -4,18 +4,21 @@ import tiktoken
 from fastapi import Depends, HTTPException
 from sqlalchemy.orm import Session
 
+from app.api.controller.chat import ChatController
+from app.api.controller.search import SearchController
+from app.api.controller.upload import DocumentUploadController
 from app.core.config import get_settings
 from app.infrastructure.database.connection import get_db
 from app.infrastructure.llm.llm_provider import LLMProvider
-from app.infrastructure.llm.providers.openai_provider import OpenAIProvider
+from app.infrastructure.llm.provider.openai_provider import OpenAIProvider
 from app.infrastructure.repository.document_repository import DocumentRepository
 from app.infrastructure.repository.postgres_document_repository import (
     PostgresDocumentRepository,
 )
-from app.services.generation.context_builder import ContextBuilder
-from app.services.generation.service import RAGService
-from app.services.ingestion.service import IngestionService
-from app.services.retrieval.service import RetrievalService
+from app.orch.rag import RAGService
+from app.service.generation.context_builder import ContextBuilder
+from app.service.ingestion.service import IngestionService
+from app.service.retrieval.service import RetrievalService
 
 
 def get_document_repository(db: Session = Depends(get_db)) -> DocumentRepository:
@@ -69,3 +72,22 @@ def get_rag_service(
     context_builder: ContextBuilder = Depends(get_context_builder),
 ) -> RAGService:
     return RAGService(retriever, llm, context_builder)
+
+
+
+def get_document_upload_controller(
+    service: IngestionService = Depends(get_ingestion_service),
+) -> DocumentUploadController:
+    return DocumentUploadController(service)
+
+
+def get_search_controller(
+    service: RetrievalService = Depends(get_retrieval_service),
+) -> SearchController:
+    return SearchController(service)
+
+
+def get_chat_controller(
+    service: RAGService = Depends(get_rag_service),
+) -> ChatController:
+    return ChatController(service)

@@ -1,0 +1,161 @@
+{
+  "method": "Manual review of all answerable responses in the scope-filter regression; not a fresh held-out score.",
+  "reviews": {
+    "dev-downtime-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-downtime-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-mttr-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-mttr-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-e1045-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-e1045-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-preventive-maintenance-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-preventive-maintenance-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-asset-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-asset-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "dev-multi-source": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "held2-asset-owner": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "held2-asset-nameplate": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "held2-e2072-isolation": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "held2-warranty-incomplete": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "held2-preventive-record": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    },
+    "held2-downtime-owner": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "Reviewed against the cited passages; the answer addresses the question without broadening the source scope."
+    }
+  }
+}

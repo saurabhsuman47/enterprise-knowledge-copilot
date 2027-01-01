@@ -1,0 +1,66 @@
+[
+  {
+    "question_id": "held2-downtime-owner",
+    "split": "held_out",
+    "question": "How are recurring causes of downtime followed up?",
+    "expected_facts": [
+      "named owner",
+      "verify",
+      "corrective actions"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Recurring causes of downtime are followed up by assigning a named owner to verify that corrective actions reduce subsequent interruptions and by creating a follow‑up work order linked to the original incident, recording which checks were completed or deferred, with the maintenance supervisor reviewing these at the weekly reliability meeting [S1][S3].",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 1,
+          "document_id": "6bd1cb6d-9f7c-41a8-88b1-e435f2970d4d",
+          "logical_document_id": "660a284f-4ab5-4964-8876-95d69f9962d1",
+          "version": 1,
+          "filename": "downtime.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 324,
+          "chunk_index": 0,
+          "content": "# Reducing machine downtime\n\nReduce machine downtime by monitoring equipment condition, investigating recurring faults and keeping critical spare parts available. Review unplanned production stoppages each week. Assign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions."
+        },
+        {
+          "source_id": "S3",
+          "chunk_id": 6,
+          "document_id": "3019ae39-7ade-4cc1-90f9-e6bf1c51d995",
+          "logical_document_id": "94bca635-78e4-4ebc-a980-b4cc1ead58a6",
+          "version": 1,
+          "filename": "e2072.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1107,
+          "chunk_index": 0,
+          "content": "# Controls fault E2072\n\nFor fault E2072, isolate the machine and contact the controls engineer. Record the asset ID, fault timestamp and controller display message in the work order. The controls engineer must approve a restart after inspection.\n\nThe operator should preserve the controller display before clearing any alarms. The shift lead should confirm that the affected line is identified in the production log. Maintenance personnel should check that the machine is isolated before opening the control cabinet. A reset attempt must not erase the original fault message from the work order. If the fault recurs after an approved restart, create a follow-up work order linked to the original incident. Record which checks were completed and which were deferred. The maintenance supervisor reviews recurring faults during the weekly reliability meeting.\n\nThe controls engineer compares the controller event history with the operator's fault timestamp. The work order should include enough detail to associate the event with the correct machine, even when several similar machines share a production line."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "downtime",
+          "downtime-owner"
+        ]
+      },
+      {
+        "source_id": "S3",
+        "valid": true,
+        "evidence_ids": [
+          "e2072-contact",
+          "e2072-record",
+          "e2072-isolation"
+        ]
+      }
+    ],
+    "elapsed_ms": 1900.74
+  }
+]

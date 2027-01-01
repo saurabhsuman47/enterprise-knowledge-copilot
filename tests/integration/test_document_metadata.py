@@ -20,11 +20,11 @@ from app.infrastructure.repository.postgres_document_repository import (
     PostgresDocumentRepository,
 )
 from app.main import app
-from app.services.generation.context_builder import ContextBuilder
-from app.services.generation.prompts.rag_prompt import FALLBACK_ANSWER
-from app.services.ingestion import service as ingestion
-from app.services.retrieval import semantic_search as semantic
-from app.services.retrieval import service as retrieval
+from app.service.generation.context_builder import ContextBuilder
+from app.service.generation.prompt.rag_prompt import FALLBACK_ANSWER
+from app.service.ingestion import service as ingestion
+from app.service.retrieval import semantic_search as semantic
+from app.service.retrieval import service as retrieval
 
 VECTOR = [1.0] + [0.0] * 383
 START = datetime(2025, 1, 1, tzinfo=UTC)
@@ -566,7 +566,7 @@ def keyword_repository(db):
 
 
 def test_keyword_ranking_and_shared_source_metadata(keyword_repository):
-    from app.services.retrieval.keyword_search import KeywordSearch
+    from app.service.retrieval.keyword_search import KeywordSearch
 
     repo = keyword_repository
     ranked = KeywordSearch(repo).search("annual leave")

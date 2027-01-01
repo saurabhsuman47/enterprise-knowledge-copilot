@@ -1,0 +1,178 @@
+{
+  "downtime": {
+    "id": "downtime",
+    "source": "downtime.md",
+    "text": "Reduce machine downtime by monitoring equipment condition",
+    "page_number": null,
+    "start_char": 29,
+    "end_char": 86,
+    "document_id": "6bd1cb6d-9f7c-41a8-88b1-e435f2970d4d",
+    "logical_document_id": "660a284f-4ab5-4964-8876-95d69f9962d1",
+    "version": 1
+  },
+  "mttr": {
+    "id": "mttr",
+    "source": "mttr.md",
+    "text": "MTTR means Mean Time To Repair",
+    "page_number": null,
+    "start_char": 28,
+    "end_char": 58,
+    "document_id": "ca4b3c41-7423-434c-999d-7e86ab74abb5",
+    "logical_document_id": "856ecfcb-dbf8-47e3-af8e-cb196c920f1d",
+    "version": 1
+  },
+  "e1045": {
+    "id": "e1045",
+    "source": "e1045.md",
+    "text": "For error code E1045, stop the machine and contact the maintenance supervisor",
+    "page_number": null,
+    "start_char": 25,
+    "end_char": 102,
+    "document_id": "553f29b0-5a6d-4086-a710-021e86e72622",
+    "logical_document_id": "16f84aac-f72f-4063-be9d-663958a74dba",
+    "version": 1
+  },
+  "preventive-maintenance": {
+    "id": "preventive-maintenance",
+    "source": "preventive-maintenance.md",
+    "text": "Preventive maintenance is scheduled inspection and servicing",
+    "page_number": null,
+    "start_char": 36,
+    "end_char": 96,
+    "document_id": "900dd1b9-7bc1-488f-8f7b-de89a0d37c3a",
+    "logical_document_id": "d7f8eb0e-7ecf-4c87-ab6a-d59af59170c5",
+    "version": 1
+  },
+  "asset": {
+    "id": "asset",
+    "source": "asset-p1-asm-004.md",
+    "text": "Asset ID P1-ASM-004 identifies the assembly conveyor",
+    "page_number": null,
+    "start_char": 18,
+    "end_char": 70,
+    "document_id": "44e9f243-86e8-4448-a9ad-fd576e4f2746",
+    "logical_document_id": "81e5aa2e-e347-452b-977e-5611a63f0523",
+    "version": 1
+  },
+  "e2072-contact": {
+    "id": "e2072-contact",
+    "source": "e2072.md",
+    "text": "For fault E2072, isolate the machine and contact the controls engineer",
+    "page_number": null,
+    "start_char": 24,
+    "end_char": 94,
+    "document_id": "3019ae39-7ade-4cc1-90f9-e6bf1c51d995",
+    "logical_document_id": "94bca635-78e4-4ebc-a980-b4cc1ead58a6",
+    "version": 1
+  },
+  "e2072-record": {
+    "id": "e2072-record",
+    "source": "e2072.md",
+    "text": "Record the asset ID, fault timestamp and controller display message in the work order",
+    "page_number": null,
+    "start_char": 96,
+    "end_char": 181,
+    "document_id": "3019ae39-7ade-4cc1-90f9-e6bf1c51d995",
+    "logical_document_id": "94bca635-78e4-4ebc-a980-b4cc1ead58a6",
+    "version": 1
+  },
+  "warranty-deadline": {
+    "id": "warranty-deadline",
+    "source": "dealer-warranty.md",
+    "text": "Dealers must submit a warranty return request within 14 calendar days of replacing a failed part",
+    "page_number": null,
+    "start_char": 27,
+    "end_char": 123,
+    "document_id": "51a93c3c-41bb-4a40-85f3-58730ab62868",
+    "logical_document_id": "ca76ad1b-b66d-4ec2-a522-a2471181e551",
+    "version": 1
+  },
+  "warranty-approval": {
+    "id": "warranty-approval",
+    "source": "dealer-warranty.md",
+    "text": "The regional warranty manager approves warranty credit after reviewing the submitted evidence",
+    "page_number": null,
+    "start_char": 188,
+    "end_char": 281,
+    "document_id": "51a93c3c-41bb-4a40-85f3-58730ab62868",
+    "logical_document_id": "ca76ad1b-b66d-4ec2-a522-a2471181e551",
+    "version": 1
+  },
+  "availability-formula": {
+    "id": "availability-formula",
+    "source": "availability.md",
+    "text": "Equipment availability equals planned operating time minus unplanned downtime, divided by planned operating time",
+    "page_number": null,
+    "start_char": 30,
+    "end_char": 142,
+    "document_id": "9d338744-8ba5-4cee-ba6a-389c10a63f77",
+    "logical_document_id": "ad6f9cb4-27e6-47b6-921c-b57f3ac93a17",
+    "version": 1
+  },
+  "asset-owner": {
+    "id": "asset-owner",
+    "source": "asset-p1-asm-004.md",
+    "text": "The assembly maintenance team owns this equipment record.",
+    "page_number": null,
+    "start_char": 83,
+    "end_char": 140,
+    "document_id": "44e9f243-86e8-4448-a9ad-fd576e4f2746",
+    "logical_document_id": "81e5aa2e-e347-452b-977e-5611a63f0523",
+    "version": 1
+  },
+  "asset-nameplate": {
+    "id": "asset-nameplate",
+    "source": "asset-p1-asm-004.md",
+    "text": "Confirm the full identifier on the machine nameplate before selecting a work order.",
+    "page_number": null,
+    "start_char": 228,
+    "end_char": 311,
+    "document_id": "44e9f243-86e8-4448-a9ad-fd576e4f2746",
+    "logical_document_id": "81e5aa2e-e347-452b-977e-5611a63f0523",
+    "version": 1
+  },
+  "e2072-isolation": {
+    "id": "e2072-isolation",
+    "source": "e2072.md",
+    "text": "Maintenance personnel should check that the machine is isolated before opening the control cabinet.",
+    "page_number": null,
+    "start_char": 417,
+    "end_char": 516,
+    "document_id": "3019ae39-7ade-4cc1-90f9-e6bf1c51d995",
+    "logical_document_id": "94bca635-78e4-4ebc-a980-b4cc1ead58a6",
+    "version": 1
+  },
+  "warranty-incomplete": {
+    "id": "warranty-incomplete",
+    "source": "dealer-warranty.md",
+    "text": "When evidence is incomplete, the reviewer requests the missing record from the dealer before making a credit decision.",
+    "page_number": null,
+    "start_char": 1088,
+    "end_char": 1206,
+    "document_id": "51a93c3c-41bb-4a40-85f3-58730ab62868",
+    "logical_document_id": "ca76ad1b-b66d-4ec2-a522-a2471181e551",
+    "version": 1
+  },
+  "preventive-record": {
+    "id": "preventive-record",
+    "source": "preventive-maintenance.md",
+    "text": "Record completed work and inspection findings in the maintenance system.",
+    "page_number": null,
+    "start_char": 308,
+    "end_char": 380,
+    "document_id": "900dd1b9-7bc1-488f-8f7b-de89a0d37c3a",
+    "logical_document_id": "d7f8eb0e-7ecf-4c87-ab6a-d59af59170c5",
+    "version": 1
+  },
+  "downtime-owner": {
+    "id": "downtime-owner",
+    "source": "downtime.md",
+    "text": "Assign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions.",
+    "page_number": null,
+    "start_char": 212,
+    "end_char": 324,
+    "document_id": "6bd1cb6d-9f7c-41a8-88b1-e435f2970d4d",
+    "logical_document_id": "660a284f-4ab5-4964-8876-95d69f9962d1",
+    "version": 1
+  }
+}

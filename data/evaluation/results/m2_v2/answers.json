@@ -1,0 +1,819 @@
+[
+  {
+    "question_id": "dev-downtime-1",
+    "split": "development",
+    "question": "How can we reduce machine downtime?",
+    "expected_facts": [
+      "Reduce machine downtime by monitoring equipment condition"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Reduce machine downtime by monitoring equipment condition, investigating recurring faults and keeping critical spare parts available. [S1]  \nReview unplanned production stoppages each week to identify patterns. [S1]  \nAssign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions. [S1]  \nSchedule preventive maintenance before equipment fails, following the manufacturer's service intervals and recording all inspections in the maintenance system. [S4]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 43,
+          "document_id": "6bd1cb6d-9f7c-41a8-88b1-e435f2970d4d",
+          "logical_document_id": "660a284f-4ab5-4964-8876-95d69f9962d1",
+          "version": 1,
+          "filename": "downtime.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 324,
+          "chunk_index": 0,
+          "content": "# Reducing machine downtime\n\nReduce machine downtime by monitoring equipment condition, investigating recurring faults and keeping critical spare parts available. Review unplanned production stoppages each week. Assign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions."
+        },
+        {
+          "source_id": "S4",
+          "chunk_id": 48,
+          "document_id": "900dd1b9-7bc1-488f-8f7b-de89a0d37c3a",
+          "logical_document_id": "d7f8eb0e-7ecf-4c87-ab6a-d59af59170c5",
+          "version": 1,
+          "filename": "preventive-maintenance.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 380,
+          "chunk_index": 0,
+          "content": "# Preventive maintenance procedure\n\nPreventive maintenance is scheduled inspection and servicing performed before equipment fails. Follow the manufacturer's service intervals, isolate the equipment using the approved procedure, inspect wear, lubricate specified components and replace parts due for service. Record completed work and inspection findings in the maintenance system."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "downtime",
+          "downtime-owner"
+        ]
+      },
+      {
+        "source_id": "S4",
+        "valid": true,
+        "evidence_ids": [
+          "preventive-maintenance",
+          "preventive-record"
+        ]
+      }
+    ],
+    "elapsed_ms": 782.4
+  },
+  {
+    "question_id": "dev-downtime-2",
+    "split": "development",
+    "question": "How do we keep production equipment running with fewer stoppages?",
+    "expected_facts": [
+      "Reduce machine downtime by monitoring equipment condition"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "To keep production equipment running with fewer stoppages, we monitor equipment condition, investigate recurring faults, keep spare parts available, review unplanned stoppages weekly, assign a named owner to each recurring cause, and perform preventive maintenance according to manufacturer intervals while recording inspections [S1][S2].",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 43,
+          "document_id": "6bd1cb6d-9f7c-41a8-88b1-e435f2970d4d",
+          "logical_document_id": "660a284f-4ab5-4964-8876-95d69f9962d1",
+          "version": 1,
+          "filename": "downtime.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 324,
+          "chunk_index": 0,
+          "content": "# Reducing machine downtime\n\nReduce machine downtime by monitoring equipment condition, investigating recurring faults and keeping critical spare parts available. Review unplanned production stoppages each week. Assign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions."
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": 48,
+          "document_id": "900dd1b9-7bc1-488f-8f7b-de89a0d37c3a",
+          "logical_document_id": "d7f8eb0e-7ecf-4c87-ab6a-d59af59170c5",
+          "version": 1,
+          "filename": "preventive-maintenance.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 380,
+          "chunk_index": 0,
+          "content": "# Preventive maintenance procedure\n\nPreventive maintenance is scheduled inspection and servicing performed before equipment fails. Follow the manufacturer's service intervals, isolate the equipment using the approved procedure, inspect wear, lubricate specified components and replace parts due for service. Record completed work and inspection findings in the maintenance system."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "downtime",
+          "downtime-owner"
+        ]
+      },
+      {
+        "source_id": "S2",
+        "valid": true,
+        "evidence_ids": [
+          "preventive-maintenance",
+          "preventive-record"
+        ]
+      }
+    ],
+    "elapsed_ms": 1774.37
+  },
+  {
+    "question_id": "dev-mttr-1",
+    "split": "development",
+    "question": "What is MTTR?",
+    "expected_facts": [
+      "MTTR means Mean Time To Repair"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "MTTR means Mean Time To Repair, which measures the average time needed to restore failed equipment to operating condition; it is calculated by dividing total repair duration by the number of completed repairs over the same reporting period [S1].",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 47,
+          "document_id": "ca4b3c41-7423-434c-999d-7e86ab74abb5",
+          "logical_document_id": "856ecfcb-dbf8-47e3-af8e-cb196c920f1d",
+          "version": 1,
+          "filename": "mttr.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 307,
+          "chunk_index": 0,
+          "content": "# Maintenance KPI glossary\n\nMTTR means Mean Time To Repair. It measures the average time needed to restore failed equipment to operating condition. Calculate MTTR by dividing total repair duration by the number of completed repairs over the same reporting period. Use consistent start and finish timestamps."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "mttr"
+        ]
+      }
+    ],
+    "elapsed_ms": 554.58
+  },
+  {
+    "question_id": "dev-mttr-2",
+    "split": "development",
+    "question": "What does the MTTR maintenance metric measure?",
+    "expected_facts": [
+      "MTTR means Mean Time To Repair"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "It measures the average time needed to restore failed equipment to operating condition. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 47,
+          "document_id": "ca4b3c41-7423-434c-999d-7e86ab74abb5",
+          "logical_document_id": "856ecfcb-dbf8-47e3-af8e-cb196c920f1d",
+          "version": 1,
+          "filename": "mttr.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 307,
+          "chunk_index": 0,
+          "content": "# Maintenance KPI glossary\n\nMTTR means Mean Time To Repair. It measures the average time needed to restore failed equipment to operating condition. Calculate MTTR by dividing total repair duration by the number of completed repairs over the same reporting period. Use consistent start and finish timestamps."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "mttr"
+        ]
+      }
+    ],
+    "elapsed_ms": 517.99
+  },
+  {
+    "question_id": "dev-e1045-1",
+    "split": "development",
+    "question": "Find error code E1045",
+    "expected_facts": [
+      "For error code E1045, stop the machine and contact the maintenance supervisor"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Error code E1045 requires stopping the machine, contacting the maintenance supervisor, recording the equipment identifier and fault timestamp, and allowing only authorized maintenance personnel to inspect the fault and approve a restart, as the instructions for this code apply specifically to E1045.[S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 44,
+          "document_id": "553f29b0-5a6d-4086-a710-021e86e72622",
+          "logical_document_id": "16f84aac-f72f-4063-be9d-663958a74dba",
+          "version": 1,
+          "filename": "e1045.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 287,
+          "chunk_index": 0,
+          "content": "# Equipment fault E1045\n\nFor error code E1045, stop the machine and contact the maintenance supervisor. Record the equipment identifier and fault timestamp. Only authorized maintenance personnel may inspect the fault and approve a restart. This instruction applies specifically to E1045."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "e1045"
+        ]
+      }
+    ],
+    "elapsed_ms": 678.44
+  },
+  {
+    "question_id": "dev-e1045-2",
+    "split": "development",
+    "question": "Who should I call for E1045?",
+    "expected_facts": [
+      "For error code E1045, stop the machine and contact the maintenance supervisor"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "You should call the maintenance supervisor. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 44,
+          "document_id": "553f29b0-5a6d-4086-a710-021e86e72622",
+          "logical_document_id": "16f84aac-f72f-4063-be9d-663958a74dba",
+          "version": 1,
+          "filename": "e1045.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 287,
+          "chunk_index": 0,
+          "content": "# Equipment fault E1045\n\nFor error code E1045, stop the machine and contact the maintenance supervisor. Record the equipment identifier and fault timestamp. Only authorized maintenance personnel may inspect the fault and approve a restart. This instruction applies specifically to E1045."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "e1045"
+        ]
+      }
+    ],
+    "elapsed_ms": 660.5
+  },
+  {
+    "question_id": "dev-preventive-maintenance-1",
+    "split": "development",
+    "question": "How does preventive maintenance work?",
+    "expected_facts": [
+      "Preventive maintenance is scheduled inspection and servicing"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Preventive maintenance involves scheduled inspections and servicing before equipment fails, following manufacturer service intervals, isolating equipment with approved procedures, inspecting wear, lubricating specified components, replacing parts due for service, and recording the completed work and findings in the maintenance system [S1].",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 48,
+          "document_id": "900dd1b9-7bc1-488f-8f7b-de89a0d37c3a",
+          "logical_document_id": "d7f8eb0e-7ecf-4c87-ab6a-d59af59170c5",
+          "version": 1,
+          "filename": "preventive-maintenance.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 380,
+          "chunk_index": 0,
+          "content": "# Preventive maintenance procedure\n\nPreventive maintenance is scheduled inspection and servicing performed before equipment fails. Follow the manufacturer's service intervals, isolate the equipment using the approved procedure, inspect wear, lubricate specified components and replace parts due for service. Record completed work and inspection findings in the maintenance system."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "preventive-maintenance",
+          "preventive-record"
+        ]
+      }
+    ],
+    "elapsed_ms": 717.7
+  },
+  {
+    "question_id": "dev-preventive-maintenance-2",
+    "split": "development",
+    "question": "How is routine equipment servicing carried out before a failure?",
+    "expected_facts": [
+      "Preventive maintenance is scheduled inspection and servicing"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Routine equipment servicing is performed by following the manufacturer’s service intervals, isolating the equipment with the approved procedure, inspecting for wear, lubricating specified components, replacing parts due for service, and recording all work and inspection findings in the maintenance system [S1].",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 48,
+          "document_id": "900dd1b9-7bc1-488f-8f7b-de89a0d37c3a",
+          "logical_document_id": "d7f8eb0e-7ecf-4c87-ab6a-d59af59170c5",
+          "version": 1,
+          "filename": "preventive-maintenance.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 380,
+          "chunk_index": 0,
+          "content": "# Preventive maintenance procedure\n\nPreventive maintenance is scheduled inspection and servicing performed before equipment fails. Follow the manufacturer's service intervals, isolate the equipment using the approved procedure, inspect wear, lubricate specified components and replace parts due for service. Record completed work and inspection findings in the maintenance system."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "preventive-maintenance",
+          "preventive-record"
+        ]
+      }
+    ],
+    "elapsed_ms": 916.39
+  },
+  {
+    "question_id": "dev-asset-1",
+    "split": "development",
+    "question": "Find asset ID P1-ASM-004",
+    "expected_facts": [
+      "Asset ID P1-ASM-004 identifies the assembly conveyor"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Asset ID P1-ASM-004 identifies the assembly conveyor in Plant 1. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 39,
+          "document_id": "44e9f243-86e8-4448-a9ad-fd576e4f2746",
+          "logical_document_id": "81e5aa2e-e347-452b-977e-5611a63f0523",
+          "version": 1,
+          "filename": "asset-p1-asm-004.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 311,
+          "chunk_index": 0,
+          "content": "# Asset register\n\nAsset ID P1-ASM-004 identifies the assembly conveyor in Plant 1. The assembly maintenance team owns this equipment record. Record inspections, repairs and replacement parts against this exact asset identifier. Confirm the full identifier on the machine nameplate before selecting a work order."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "asset",
+          "asset-owner",
+          "asset-nameplate"
+        ]
+      }
+    ],
+    "elapsed_ms": 647.83
+  },
+  {
+    "question_id": "dev-asset-2",
+    "split": "development",
+    "question": "Which equipment has identifier P1-ASM-004?",
+    "expected_facts": [
+      "Asset ID P1-ASM-004 identifies the assembly conveyor"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The equipment with identifier P1-ASM-004 is the assembly conveyor in Plant 1. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 39,
+          "document_id": "44e9f243-86e8-4448-a9ad-fd576e4f2746",
+          "logical_document_id": "81e5aa2e-e347-452b-977e-5611a63f0523",
+          "version": 1,
+          "filename": "asset-p1-asm-004.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 311,
+          "chunk_index": 0,
+          "content": "# Asset register\n\nAsset ID P1-ASM-004 identifies the assembly conveyor in Plant 1. The assembly maintenance team owns this equipment record. Record inspections, repairs and replacement parts against this exact asset identifier. Confirm the full identifier on the machine nameplate before selecting a work order."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "asset",
+          "asset-owner",
+          "asset-nameplate"
+        ]
+      }
+    ],
+    "elapsed_ms": 600.57
+  },
+  {
+    "question_id": "dev-multi-source",
+    "split": "development",
+    "question": "For E1045, who should I contact, and what does MTTR stand for?",
+    "expected_facts": [
+      "contact the maintenance supervisor",
+      "Mean Time To Repair"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Contact the maintenance supervisor. [S1]  \n\nMTTR stands for Mean Time To Repair. [S2]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 44,
+          "document_id": "553f29b0-5a6d-4086-a710-021e86e72622",
+          "logical_document_id": "16f84aac-f72f-4063-be9d-663958a74dba",
+          "version": 1,
+          "filename": "e1045.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 287,
+          "chunk_index": 0,
+          "content": "# Equipment fault E1045\n\nFor error code E1045, stop the machine and contact the maintenance supervisor. Record the equipment identifier and fault timestamp. Only authorized maintenance personnel may inspect the fault and approve a restart. This instruction applies specifically to E1045."
+        },
+        {
+          "source_id": "S2",
+          "chunk_id": 47,
+          "document_id": "ca4b3c41-7423-434c-999d-7e86ab74abb5",
+          "logical_document_id": "856ecfcb-dbf8-47e3-af8e-cb196c920f1d",
+          "version": 1,
+          "filename": "mttr.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 307,
+          "chunk_index": 0,
+          "content": "# Maintenance KPI glossary\n\nMTTR means Mean Time To Repair. It measures the average time needed to restore failed equipment to operating condition. Calculate MTTR by dividing total repair duration by the number of completed repairs over the same reporting period. Use consistent start and finish timestamps."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "e1045"
+        ]
+      },
+      {
+        "source_id": "S2",
+        "valid": true,
+        "evidence_ids": [
+          "mttr"
+        ]
+      }
+    ],
+    "elapsed_ms": 607.19
+  },
+  {
+    "question_id": "dev-unanswerable",
+    "split": "development",
+    "question": "What is the restart password for fault E1045?",
+    "expected_facts": [],
+    "expected_abstention": true,
+    "response": {
+      "answer": "The supplied documents do not answer this question.",
+      "sources": [],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": true,
+    "references": [],
+    "elapsed_ms": 546.08
+  },
+  {
+    "question_id": "held2-asset-owner",
+    "split": "held_out",
+    "question": "Who owns the assembly conveyor equipment record?",
+    "expected_facts": [
+      "assembly maintenance team"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The assembly conveyor equipment record is owned by the assembly maintenance team.[S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 39,
+          "document_id": "44e9f243-86e8-4448-a9ad-fd576e4f2746",
+          "logical_document_id": "81e5aa2e-e347-452b-977e-5611a63f0523",
+          "version": 1,
+          "filename": "asset-p1-asm-004.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 311,
+          "chunk_index": 0,
+          "content": "# Asset register\n\nAsset ID P1-ASM-004 identifies the assembly conveyor in Plant 1. The assembly maintenance team owns this equipment record. Record inspections, repairs and replacement parts against this exact asset identifier. Confirm the full identifier on the machine nameplate before selecting a work order."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "asset",
+          "asset-owner",
+          "asset-nameplate"
+        ]
+      }
+    ],
+    "elapsed_ms": 557.53
+  },
+  {
+    "question_id": "held2-asset-nameplate",
+    "split": "held_out",
+    "question": "What should be checked before selecting a work order for P1-ASM-004?",
+    "expected_facts": [
+      "full identifier",
+      "machine nameplate"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Before selecting a work order for P1-ASM-004, you should confirm that the work order references the exact asset identifier and verify that the full identifier on the machine nameplate matches P1-ASM-004. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 39,
+          "document_id": "44e9f243-86e8-4448-a9ad-fd576e4f2746",
+          "logical_document_id": "81e5aa2e-e347-452b-977e-5611a63f0523",
+          "version": 1,
+          "filename": "asset-p1-asm-004.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 311,
+          "chunk_index": 0,
+          "content": "# Asset register\n\nAsset ID P1-ASM-004 identifies the assembly conveyor in Plant 1. The assembly maintenance team owns this equipment record. Record inspections, repairs and replacement parts against this exact asset identifier. Confirm the full identifier on the machine nameplate before selecting a work order."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "asset",
+          "asset-owner",
+          "asset-nameplate"
+        ]
+      }
+    ],
+    "elapsed_ms": 854.1
+  },
+  {
+    "question_id": "held2-e2072-isolation",
+    "split": "held_out",
+    "question": "What must maintenance check before opening the control cabinet after E2072?",
+    "expected_facts": [
+      "machine is isolated"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Maintenance personnel must check that the machine is isolated before opening the control cabinet. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 45,
+          "document_id": "3019ae39-7ade-4cc1-90f9-e6bf1c51d995",
+          "logical_document_id": "94bca635-78e4-4ebc-a980-b4cc1ead58a6",
+          "version": 1,
+          "filename": "e2072.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1107,
+          "chunk_index": 0,
+          "content": "# Controls fault E2072\n\nFor fault E2072, isolate the machine and contact the controls engineer. Record the asset ID, fault timestamp and controller display message in the work order. The controls engineer must approve a restart after inspection.\n\nThe operator should preserve the controller display before clearing any alarms. The shift lead should confirm that the affected line is identified in the production log. Maintenance personnel should check that the machine is isolated before opening the control cabinet. A reset attempt must not erase the original fault message from the work order. If the fault recurs after an approved restart, create a follow-up work order linked to the original incident. Record which checks were completed and which were deferred. The maintenance supervisor reviews recurring faults during the weekly reliability meeting.\n\nThe controls engineer compares the controller event history with the operator's fault timestamp. The work order should include enough detail to associate the event with the correct machine, even when several similar machines share a production line."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "e2072-contact",
+          "e2072-record",
+          "e2072-isolation"
+        ]
+      }
+    ],
+    "elapsed_ms": 859.53
+  },
+  {
+    "question_id": "held2-warranty-incomplete",
+    "split": "held_out",
+    "question": "What happens if a dealer warranty request has incomplete evidence?",
+    "expected_facts": [
+      "requests the missing record",
+      "dealer"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "When evidence is incomplete, the reviewer requests the missing record from the dealer before making a credit decision. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 41,
+          "document_id": "51a93c3c-41bb-4a40-85f3-58730ab62868",
+          "logical_document_id": "ca76ad1b-b66d-4ec2-a522-a2471181e551",
+          "version": 1,
+          "filename": "dealer-warranty.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1157,
+          "chunk_index": 0,
+          "content": "# Dealer warranty returns\n\nDealers must submit a warranty return request within 14 calendar days of replacing a failed part. Attach the asset ID, failure date and replacement part number. The regional warranty manager approves warranty credit after reviewing the submitted evidence.\n\nThe dealer should keep the removed component available until the request has been reviewed. The request record should identify the site and the service technician who performed the replacement. If photographs are available, attach views that show the failed area and the part label. Record the serial number exactly as printed on the component. A shipping receipt may be added after the initial request, but the initial request must contain enough information to identify the asset and replacement. The dealer should retain a copy of the decision with the service case.\n\nWarranty staff compare the submitted dates with the repair record and confirm that the part number matches the service case. The review should distinguish a replacement performed for a verified failure from a preventive replacement. When evidence is incomplete, the reviewer requests the missing record"
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "warranty-deadline",
+          "warranty-approval",
+          "warranty-incomplete"
+        ]
+      }
+    ],
+    "elapsed_ms": 572.08
+  },
+  {
+    "question_id": "held2-preventive-record",
+    "split": "held_out",
+    "question": "What gets recorded after preventive maintenance?",
+    "expected_facts": [
+      "completed work",
+      "inspection findings",
+      "maintenance system"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Record completed work and inspection findings in the maintenance system. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 48,
+          "document_id": "900dd1b9-7bc1-488f-8f7b-de89a0d37c3a",
+          "logical_document_id": "d7f8eb0e-7ecf-4c87-ab6a-d59af59170c5",
+          "version": 1,
+          "filename": "preventive-maintenance.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 380,
+          "chunk_index": 0,
+          "content": "# Preventive maintenance procedure\n\nPreventive maintenance is scheduled inspection and servicing performed before equipment fails. Follow the manufacturer's service intervals, isolate the equipment using the approved procedure, inspect wear, lubricate specified components and replace parts due for service. Record completed work and inspection findings in the maintenance system."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "preventive-maintenance",
+          "preventive-record"
+        ]
+      }
+    ],
+    "elapsed_ms": 645.3
+  },
+  {
+    "question_id": "held2-downtime-owner",
+    "split": "held_out",
+    "question": "How are recurring causes of downtime followed up?",
+    "expected_facts": [
+      "named owner",
+      "verify",
+      "corrective actions"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Recurring causes of downtime are followed up by creating a follow‑up work order linked to the original incident and recording which checks were completed or deferred. [S3] These recurring faults are reviewed by the maintenance supervisor during the weekly reliability meeting. [S3] Additionally, a named owner is assigned to each recurring cause to verify that corrective actions reduce subsequent interruptions. [S1]",
+      "sources": [
+        {
+          "source_id": "S3",
+          "chunk_id": 45,
+          "document_id": "3019ae39-7ade-4cc1-90f9-e6bf1c51d995",
+          "logical_document_id": "94bca635-78e4-4ebc-a980-b4cc1ead58a6",
+          "version": 1,
+          "filename": "e2072.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1107,
+          "chunk_index": 0,
+          "content": "# Controls fault E2072\n\nFor fault E2072, isolate the machine and contact the controls engineer. Record the asset ID, fault timestamp and controller display message in the work order. The controls engineer must approve a restart after inspection.\n\nThe operator should preserve the controller display before clearing any alarms. The shift lead should confirm that the affected line is identified in the production log. Maintenance personnel should check that the machine is isolated before opening the control cabinet. A reset attempt must not erase the original fault message from the work order. If the fault recurs after an approved restart, create a follow-up work order linked to the original incident. Record which checks were completed and which were deferred. The maintenance supervisor reviews recurring faults during the weekly reliability meeting.\n\nThe controls engineer compares the controller event history with the operator's fault timestamp. The work order should include enough detail to associate the event with the correct machine, even when several similar machines share a production line."
+        },
+        {
+          "source_id": "S1",
+          "chunk_id": 43,
+          "document_id": "6bd1cb6d-9f7c-41a8-88b1-e435f2970d4d",
+          "logical_document_id": "660a284f-4ab5-4964-8876-95d69f9962d1",
+          "version": 1,
+          "filename": "downtime.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 324,
+          "chunk_index": 0,
+          "content": "# Reducing machine downtime\n\nReduce machine downtime by monitoring equipment condition, investigating recurring faults and keeping critical spare parts available. Review unplanned production stoppages each week. Assign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S3",
+        "valid": true,
+        "evidence_ids": [
+          "e2072-contact",
+          "e2072-record",
+          "e2072-isolation"
+        ]
+      },
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "downtime",
+          "downtime-owner"
+        ]
+      }
+    ],
+    "elapsed_ms": 780.05
+  },
+  {
+    "question_id": "held2-unanswerable-price",
+    "split": "held_out",
+    "question": "What is the replacement part price for P1-ASM-004?",
+    "expected_facts": [],
+    "expected_abstention": true,
+    "response": {
+      "answer": "The supplied documents do not answer this question.",
+      "sources": [],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": true,
+    "references": [],
+    "elapsed_ms": 527.69
+  },
+  {
+    "question_id": "held2-unanswerable-approval-hours",
+    "split": "held_out",
+    "question": "How many hours may the controls engineer take to approve an E2072 restart?",
+    "expected_facts": [],
+    "expected_abstention": true,
+    "response": {
+      "answer": "The supplied documents do not answer this question.",
+      "sources": [],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": true,
+    "references": [],
+    "elapsed_ms": 415.68
+  }
+]

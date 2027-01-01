@@ -22,9 +22,9 @@ from app.infrastructure.database.models import Document, DocumentChunk
 from app.infrastructure.repository.postgres_document_repository import (
     PostgresDocumentRepository,
 )
-from app.services.embeddings.service import get_embedding_model
-from app.services.ingestion.service import IngestionService
-from app.services.retrieval.service import RetrievalService
+from app.service.embedding.service import get_embedding_model
+from app.service.ingestion.service import IngestionService
+from app.service.retrieval.service import RetrievalService
 
 ROOT = Path(__file__).resolve().parents[1]
 DATASET = ROOT / "data/evaluation/development.json"

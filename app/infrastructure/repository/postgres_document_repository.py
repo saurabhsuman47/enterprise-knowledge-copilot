@@ -4,7 +4,7 @@ from uuid import UUID
 from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
-from app.entities import SavedRevision
+from app.entity import SavedRevision
 from app.infrastructure.database.models import (
     Document,
     DocumentChunk,

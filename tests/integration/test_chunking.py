@@ -1,7 +1,7 @@
 import pytest
 
-from app.services.embeddings.service import count_tokens, get_embedding_model
-from app.services.ingestion.chunking import chunk_text
+from app.service.embedding.service import count_tokens, get_embedding_model
+from app.service.ingestion.chunking import chunk_text
 
 
 def test_token_windows_and_overlap():

@@ -1,0 +1,176 @@
+{
+  "method": "Manual answer and cited-passage review of the complete M2 v2 run; a general claim is unsupported when its cited procedure applies only to a specific fault.",
+  "reviews": {
+    "dev-downtime-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-downtime-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-mttr-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-mttr-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-e1045-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-e1045-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-preventive-maintenance-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-preventive-maintenance-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-asset-1": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-asset-2": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "dev-multi-source": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        },
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "held2-asset-owner": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "held2-asset-nameplate": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "held2-e2072-isolation": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "held2-warranty-incomplete": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "held2-preventive-record": {
+      "answer_correct": true,
+      "claims": [
+        {
+          "supported": true
+        }
+      ],
+      "note": "The answer addresses the question and each reviewed claim is supported by its cited passage."
+    },
+    "held2-downtime-owner": {
+      "answer_correct": false,
+      "claims": [
+        {
+          "supported": false
+        },
+        {
+          "supported": false
+        },
+        {
+          "supported": true
+        }
+      ],
+      "note": "The requested named-owner action is cited to downtime.md, but the first two sentences present E2072-specific work-order and review steps as a general downtime procedure."
+    }
+  }
+}

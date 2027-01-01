@@ -1,0 +1,44 @@
+[
+  {
+    "question_id": "held2-downtime-owner",
+    "split": "held_out",
+    "question": "How are recurring causes of downtime followed up?",
+    "expected_facts": [
+      "named owner",
+      "verify",
+      "corrective actions"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Recurring causes of downtime are followed up by assigning a named owner to each recurring cause and verifying that corrective actions reduce subsequent interruptions. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 1,
+          "document_id": "6bd1cb6d-9f7c-41a8-88b1-e435f2970d4d",
+          "logical_document_id": "660a284f-4ab5-4964-8876-95d69f9962d1",
+          "version": 1,
+          "filename": "downtime.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 324,
+          "chunk_index": 0,
+          "content": "# Reducing machine downtime\n\nReduce machine downtime by monitoring equipment condition, investigating recurring faults and keeping critical spare parts available. Review unplanned production stoppages each week. Assign a named owner to each recurring cause and verify that corrective actions reduce subsequent interruptions."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "downtime",
+          "downtime-owner"
+        ]
+      }
+    ],
+    "elapsed_ms": 809.38
+  }
+]

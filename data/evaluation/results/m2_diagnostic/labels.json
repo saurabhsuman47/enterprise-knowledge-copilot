@@ -1,0 +1,112 @@
+{
+  "downtime": {
+    "id": "downtime",
+    "source": "downtime.md",
+    "text": "Reduce machine downtime by monitoring equipment condition",
+    "page_number": null,
+    "start_char": 29,
+    "end_char": 86,
+    "document_id": "4055de2e-4738-4d16-ad4f-3fde9822ff03",
+    "logical_document_id": "8ff7c776-0ab3-4280-9d0e-855cb892eb4f",
+    "version": 1
+  },
+  "mttr": {
+    "id": "mttr",
+    "source": "mttr.md",
+    "text": "MTTR means Mean Time To Repair",
+    "page_number": null,
+    "start_char": 28,
+    "end_char": 58,
+    "document_id": "638f58f9-c3fa-4cf6-ba04-d1050f9709db",
+    "logical_document_id": "a9d0170a-4e7f-4e4c-97c1-70010f707cc1",
+    "version": 1
+  },
+  "e1045": {
+    "id": "e1045",
+    "source": "e1045.md",
+    "text": "For error code E1045, stop the machine and contact the maintenance supervisor",
+    "page_number": null,
+    "start_char": 25,
+    "end_char": 102,
+    "document_id": "43d24147-f7cd-4f0d-83e0-b7a72045713a",
+    "logical_document_id": "8818d450-db87-4b21-b879-3b6dac9f75aa",
+    "version": 1
+  },
+  "preventive-maintenance": {
+    "id": "preventive-maintenance",
+    "source": "preventive-maintenance.md",
+    "text": "Preventive maintenance is scheduled inspection and servicing",
+    "page_number": null,
+    "start_char": 36,
+    "end_char": 96,
+    "document_id": "3507dcdf-7842-4f69-b12c-73acaab262b5",
+    "logical_document_id": "1f83749e-245c-4fdd-9714-1992f657916a",
+    "version": 1
+  },
+  "asset": {
+    "id": "asset",
+    "source": "asset-p1-asm-004.md",
+    "text": "Asset ID P1-ASM-004 identifies the assembly conveyor",
+    "page_number": null,
+    "start_char": 18,
+    "end_char": 70,
+    "document_id": "ac39da85-fdfa-4361-a1da-8f4c1215dae2",
+    "logical_document_id": "a29b74cb-326d-4801-85e8-61bd1947c027",
+    "version": 1
+  },
+  "e2072-contact": {
+    "id": "e2072-contact",
+    "source": "e2072.md",
+    "text": "For fault E2072, isolate the machine and contact the controls engineer",
+    "page_number": null,
+    "start_char": 24,
+    "end_char": 94,
+    "document_id": "33ee9766-0f7b-49d1-b66d-2e3eea17036f",
+    "logical_document_id": "a6edd07c-aa64-4cfb-bdb7-3dd3ca91c805",
+    "version": 1
+  },
+  "e2072-record": {
+    "id": "e2072-record",
+    "source": "e2072.md",
+    "text": "Record the asset ID, fault timestamp and controller display message in the work order",
+    "page_number": null,
+    "start_char": 96,
+    "end_char": 181,
+    "document_id": "33ee9766-0f7b-49d1-b66d-2e3eea17036f",
+    "logical_document_id": "a6edd07c-aa64-4cfb-bdb7-3dd3ca91c805",
+    "version": 1
+  },
+  "warranty-deadline": {
+    "id": "warranty-deadline",
+    "source": "dealer-warranty.md",
+    "text": "Dealers must submit a warranty return request within 14 calendar days of replacing a failed part",
+    "page_number": null,
+    "start_char": 27,
+    "end_char": 123,
+    "document_id": "ca85f250-ad38-4d0a-8fa5-3569a2654ff5",
+    "logical_document_id": "3809566c-fa13-49f9-a298-e3656423df41",
+    "version": 1
+  },
+  "warranty-approval": {
+    "id": "warranty-approval",
+    "source": "dealer-warranty.md",
+    "text": "The regional warranty manager approves warranty credit after reviewing the submitted evidence",
+    "page_number": null,
+    "start_char": 188,
+    "end_char": 281,
+    "document_id": "ca85f250-ad38-4d0a-8fa5-3569a2654ff5",
+    "logical_document_id": "3809566c-fa13-49f9-a298-e3656423df41",
+    "version": 1
+  },
+  "availability-formula": {
+    "id": "availability-formula",
+    "source": "availability.md",
+    "text": "Equipment availability equals planned operating time minus unplanned downtime, divided by planned operating time",
+    "page_number": null,
+    "start_char": 30,
+    "end_char": 142,
+    "document_id": "d74efbf2-0dcd-4ccf-a900-81129da2853b",
+    "logical_document_id": "5c9c32ac-8add-411e-bf7e-e26ac3f9391b",
+    "version": 1
+  }
+}

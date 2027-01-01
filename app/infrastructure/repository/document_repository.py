@@ -2,7 +2,7 @@ from abc import ABC, abstractmethod
 from datetime import datetime
 from uuid import UUID
 
-from app.entities import SavedRevision
+from app.entity import SavedRevision
 
 
 class DocumentRepository(ABC):
