@@ -1,0 +1,222 @@
+{
+  "fault-action": {
+    "id": "fault-action",
+    "source": "fresh-compressor-c3142.md",
+    "text": "The operator must stop the start sequence, isolate the compressor and contact the utilities engineer.",
+    "page_number": null,
+    "start_char": 139,
+    "end_char": 240,
+    "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+    "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+    "version": 1
+  },
+  "fault-record": {
+    "id": "fault-record",
+    "source": "fresh-compressor-c3142.md",
+    "text": "The operator records the equipment identifier, inlet pressure reading, alarm time and controller display message in the incident record.",
+    "page_number": null,
+    "start_char": 241,
+    "end_char": 377,
+    "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+    "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+    "version": 1
+  },
+  "fault-restart": {
+    "id": "fault-restart",
+    "source": "fresh-compressor-c3142.md",
+    "text": "Only the utilities engineer may approve another start after inspection.",
+    "page_number": null,
+    "start_char": 501,
+    "end_char": 572,
+    "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+    "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+    "version": 1
+  },
+  "fault-compare": {
+    "id": "fault-compare",
+    "source": "fresh-compressor-c3142.md",
+    "text": "The utilities engineer compares the inlet pressure trend with the upstream supply reading and checks the intake strainer.",
+    "page_number": null,
+    "start_char": 379,
+    "end_char": 500,
+    "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+    "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+    "version": 1
+  },
+  "fault-followup": {
+    "id": "fault-followup",
+    "source": "fresh-compressor-c3142.md",
+    "text": "If C3142 recurs within 48 hours of an approved restart, create a follow-up work order linked to the original incident and attach the pressure trend.",
+    "page_number": null,
+    "start_char": 763,
+    "end_char": 911,
+    "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+    "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+    "version": 1
+  },
+  "filter-trigger": {
+    "id": "filter-trigger",
+    "source": "fresh-filter-service.md",
+    "text": "Replace the intake filter every 90 calendar days or when the measured pressure drop across it exceeds 18 kPa, whichever happens first.",
+    "page_number": null,
+    "start_char": 33,
+    "end_char": 167,
+    "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+    "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+    "version": 1
+  },
+  "filter-gauges": {
+    "id": "filter-gauges",
+    "source": "fresh-filter-service.md",
+    "text": "Before removing the cartridge, isolate the unit and verify that both upstream and downstream gauges read zero.",
+    "page_number": null,
+    "start_char": 321,
+    "end_char": 431,
+    "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+    "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+    "version": 1
+  },
+  "filter-record": {
+    "id": "filter-record",
+    "source": "fresh-filter-service.md",
+    "text": "After fitting the new cartridge, record the measured pressure drop, cartridge lot number, service date and technician identifier in the maintenance system.",
+    "page_number": null,
+    "start_char": 432,
+    "end_char": 587,
+    "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+    "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+    "version": 1
+  },
+  "filter-unreadable": {
+    "id": "filter-unreadable",
+    "source": "fresh-filter-service.md",
+    "text": "If a gauge is unreadable, do not infer a zero reading. Ask maintenance to restore the gauge before opening the filter housing.",
+    "page_number": null,
+    "start_char": 701,
+    "end_char": 827,
+    "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+    "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+    "version": 1
+  },
+  "transfer-owner": {
+    "id": "transfer-owner",
+    "source": "fresh-spare-transfer.md",
+    "text": "The requesting site's maintenance coordinator starts an interplant spare transfer.",
+    "page_number": null,
+    "start_char": 35,
+    "end_char": 117,
+    "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+    "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+    "version": 1
+  },
+  "transfer-fields": {
+    "id": "transfer-fields",
+    "source": "fresh-spare-transfer.md",
+    "text": "The request must include the source site, destination site, asset ID, part number and urgency.",
+    "page_number": null,
+    "start_char": 118,
+    "end_char": 212,
+    "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+    "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+    "version": 1
+  },
+  "transfer-stock": {
+    "id": "transfer-stock",
+    "source": "fresh-spare-transfer.md",
+    "text": "The central warehouse confirms that the source site has available stock before a transfer is approved.",
+    "page_number": null,
+    "start_char": 213,
+    "end_char": 315,
+    "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+    "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+    "version": 1
+  },
+  "transfer-cutoff": {
+    "id": "transfer-cutoff",
+    "source": "fresh-spare-transfer.md",
+    "text": "Requests marked urgent and received before 14:00 local warehouse time are reviewed for same-day dispatch. This is a review cutoff, not a promise of delivery.",
+    "page_number": null,
+    "start_char": 396,
+    "end_char": 553,
+    "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+    "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+    "version": 1
+  },
+  "transfer-seal": {
+    "id": "transfer-seal",
+    "source": "fresh-spare-transfer.md",
+    "text": "If the seal is broken, the receiving technician records the discrepancy and holds the part for inspection.",
+    "page_number": null,
+    "start_char": 747,
+    "end_char": 853,
+    "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+    "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+    "version": 1
+  },
+  "energy-formula": {
+    "id": "energy-formula",
+    "source": "fresh-energy-review.md",
+    "text": "Specific energy consumption is the metered electricity in kWh divided by the number of accepted production units for the same calendar month. Rejected units are excluded from the denominator.",
+    "page_number": null,
+    "start_char": 25,
+    "end_char": 216,
+    "document_id": "a6f3eb5e-dbbe-43e4-bee3-bf4c6bf7b14c",
+    "logical_document_id": "d10b43c1-4b77-457a-aed6-37631c397f35",
+    "version": 1
+  },
+  "energy-gap": {
+    "id": "energy-gap",
+    "source": "fresh-energy-review.md",
+    "text": "Flag any meter-data gap longer than two hours for review. Do not silently fill a gap with an estimated reading.",
+    "page_number": null,
+    "start_char": 338,
+    "end_char": 449,
+    "document_id": "a6f3eb5e-dbbe-43e4-bee3-bf4c6bf7b14c",
+    "logical_document_id": "d10b43c1-4b77-457a-aed6-37631c397f35",
+    "version": 1
+  },
+  "energy-zero": {
+    "id": "energy-zero",
+    "source": "fresh-energy-review.md",
+    "text": "For a month with zero accepted units, do not calculate a numeric specific-energy value. Record it as unavailable and explain the zero denominator.",
+    "page_number": null,
+    "start_char": 702,
+    "end_char": 848,
+    "document_id": "a6f3eb5e-dbbe-43e4-bee3-bf4c6bf7b14c",
+    "logical_document_id": "d10b43c1-4b77-457a-aed6-37631c397f35",
+    "version": 1
+  },
+  "handover-fields": {
+    "id": "handover-fields",
+    "source": "fresh-shift-handover.md",
+    "text": "At the end of a shift, the outgoing technician records each open incident's asset ID, current equipment state, work order number, checks completed and checks still pending.",
+    "page_number": null,
+    "start_char": 30,
+    "end_char": 202,
+    "document_id": "3330bd44-0f04-4fd2-801a-a490168a5c68",
+    "logical_document_id": "3fdcc9bd-7df0-431a-b5e9-5f85b1445d7d",
+    "version": 1
+  },
+  "handover-ack": {
+    "id": "handover-ack",
+    "source": "fresh-shift-handover.md",
+    "text": "The incoming technician reads that record before continuing work and acknowledges the handover in the maintenance system.",
+    "page_number": null,
+    "start_char": 203,
+    "end_char": 324,
+    "document_id": "3330bd44-0f04-4fd2-801a-a490168a5c68",
+    "logical_document_id": "3fdcc9bd-7df0-431a-b5e9-5f85b1445d7d",
+    "version": 1
+  },
+  "handover-workorder": {
+    "id": "handover-workorder",
+    "source": "fresh-shift-handover.md",
+    "text": "When an incident spans several shifts, the same work order number is carried forward so the investigation history stays connected.",
+    "page_number": null,
+    "start_char": 534,
+    "end_char": 664,
+    "document_id": "3330bd44-0f04-4fd2-801a-a490168a5c68",
+    "logical_document_id": "3fdcc9bd-7df0-431a-b5e9-5f85b1445d7d",
+    "version": 1
+  }
+}

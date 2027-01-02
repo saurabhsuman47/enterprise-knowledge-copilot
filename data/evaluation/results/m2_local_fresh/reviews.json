@@ -1,0 +1,191 @@
+{
+  "local3-dev-c3142-action": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "When C3142 appears during a compressor start, the operator must stop the start sequence, isolate the compressor, and contact the utilities engineer while recording the incident details in the equipment record. [S1]",
+        "supported": false,
+        "note": "The source says incident record, while the answer says equipment record."
+      }
+    ]
+  },
+  "local3-dev-c3142-record": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The incident record for C3142 must contain the equipment identifier, the inlet pressure reading, the alarm time, and the controller display message. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-c3142-restart": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "Only the utilities engineer may approve another start after inspection. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-filter-trigger": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The compressed‑air intake filter must be replaced every 90 calendar days or earlier when the measured pressure drop across it exceeds 18 kPa, whichever occurs first. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-filter-gauges": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "Both the upstream and downstream pressure gauges must read zero before the filter cartridge is removed. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-filter-record": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "After fitting the filter cartridge, the recorded details are the measured pressure drop, cartridge lot number, service date, and technician identifier. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-transfer-owner": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The requesting site’s maintenance coordinator starts an interplant spare‑part transfer. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-transfer-fields": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The interplant spare request must include the source site, destination site, asset ID, part number and urgency. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-transfer-stock": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The central warehouse confirms source‑site stock before approving a spare transfer. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-energy-formula": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "Monthly specific energy consumption is calculated by dividing the metered electricity in kWh by the number of accepted production units for that calendar month, excluding rejected units [S1].",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-handover-fields": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The outgoing technician records each open incident’s asset ID, current equipment state, work order number, checks completed, and checks still pending. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-dev-no-price": {
+    "answer_correct": false,
+    "claims": []
+  },
+  "local3-held-c3142-compare": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The utilities engineer compares the inlet pressure trend with the upstream supply reading. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-held-c3142-followup": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The follow‑up work order must be linked to the original incident and include the pressure trend. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-held-filter-unreadable": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "No – the procedure explicitly states that if a gauge is unreadable, a technician must not infer a zero reading and should request maintenance to restore the gauge before opening the filter housing. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-held-transfer-cutoff": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "No – a request marked urgent and received before 14:00 local warehouse time is only reviewed for same‑day dispatch; it is not a promise of delivery that day. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-held-transfer-seal": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "If the seal is broken, the receiving technician records the discrepancy and holds the part for inspection. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-held-energy-zero": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "Record it as unavailable, noting that no numeric specific‑energy value can be calculated because the denominator is zero [S1].",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ]
+  },
+  "local3-held-no-shipping-charge": {
+    "answer_correct": false,
+    "claims": []
+  },
+  "local3-held-no-handover-minutes": {
+    "answer_correct": true,
+    "claims": [
+      {
+        "text": "The handover procedure does not specify a fixed number of minutes for acknowledgement. [S1]",
+        "supported": true,
+        "note": "Supported by the cited passage."
+      }
+    ],
+    "label_issue": "The source explicitly says no fixed number of minutes is specified. The cited answer is supported, but the frozen label expected exact abstention."
+  }
+}

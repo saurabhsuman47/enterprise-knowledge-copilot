@@ -1,0 +1,433 @@
+{
+  "version": 3,
+  "as_of": null,
+  "sources": [
+    "fresh-compressor-c3142.md",
+    "fresh-filter-service.md",
+    "fresh-spare-transfer.md",
+    "fresh-energy-review.md",
+    "fresh-shift-handover.md"
+  ],
+  "evidence": [
+    {
+      "id": "fault-action",
+      "source": "fresh-compressor-c3142.md",
+      "text": "The operator must stop the start sequence, isolate the compressor and contact the utilities engineer.",
+      "page_number": null,
+      "start_char": 139,
+      "end_char": 240
+    },
+    {
+      "id": "fault-record",
+      "source": "fresh-compressor-c3142.md",
+      "text": "The operator records the equipment identifier, inlet pressure reading, alarm time and controller display message in the incident record.",
+      "page_number": null,
+      "start_char": 241,
+      "end_char": 377
+    },
+    {
+      "id": "fault-restart",
+      "source": "fresh-compressor-c3142.md",
+      "text": "Only the utilities engineer may approve another start after inspection.",
+      "page_number": null,
+      "start_char": 501,
+      "end_char": 572
+    },
+    {
+      "id": "fault-compare",
+      "source": "fresh-compressor-c3142.md",
+      "text": "The utilities engineer compares the inlet pressure trend with the upstream supply reading and checks the intake strainer.",
+      "page_number": null,
+      "start_char": 379,
+      "end_char": 500
+    },
+    {
+      "id": "fault-followup",
+      "source": "fresh-compressor-c3142.md",
+      "text": "If C3142 recurs within 48 hours of an approved restart, create a follow-up work order linked to the original incident and attach the pressure trend.",
+      "page_number": null,
+      "start_char": 763,
+      "end_char": 911
+    },
+    {
+      "id": "filter-trigger",
+      "source": "fresh-filter-service.md",
+      "text": "Replace the intake filter every 90 calendar days or when the measured pressure drop across it exceeds 18 kPa, whichever happens first.",
+      "page_number": null,
+      "start_char": 33,
+      "end_char": 167
+    },
+    {
+      "id": "filter-gauges",
+      "source": "fresh-filter-service.md",
+      "text": "Before removing the cartridge, isolate the unit and verify that both upstream and downstream gauges read zero.",
+      "page_number": null,
+      "start_char": 321,
+      "end_char": 431
+    },
+    {
+      "id": "filter-record",
+      "source": "fresh-filter-service.md",
+      "text": "After fitting the new cartridge, record the measured pressure drop, cartridge lot number, service date and technician identifier in the maintenance system.",
+      "page_number": null,
+      "start_char": 432,
+      "end_char": 587
+    },
+    {
+      "id": "filter-unreadable",
+      "source": "fresh-filter-service.md",
+      "text": "If a gauge is unreadable, do not infer a zero reading. Ask maintenance to restore the gauge before opening the filter housing.",
+      "page_number": null,
+      "start_char": 701,
+      "end_char": 827
+    },
+    {
+      "id": "transfer-owner",
+      "source": "fresh-spare-transfer.md",
+      "text": "The requesting site's maintenance coordinator starts an interplant spare transfer.",
+      "page_number": null,
+      "start_char": 35,
+      "end_char": 117
+    },
+    {
+      "id": "transfer-fields",
+      "source": "fresh-spare-transfer.md",
+      "text": "The request must include the source site, destination site, asset ID, part number and urgency.",
+      "page_number": null,
+      "start_char": 118,
+      "end_char": 212
+    },
+    {
+      "id": "transfer-stock",
+      "source": "fresh-spare-transfer.md",
+      "text": "The central warehouse confirms that the source site has available stock before a transfer is approved.",
+      "page_number": null,
+      "start_char": 213,
+      "end_char": 315
+    },
+    {
+      "id": "transfer-cutoff",
+      "source": "fresh-spare-transfer.md",
+      "text": "Requests marked urgent and received before 14:00 local warehouse time are reviewed for same-day dispatch. This is a review cutoff, not a promise of delivery.",
+      "page_number": null,
+      "start_char": 396,
+      "end_char": 553
+    },
+    {
+      "id": "transfer-seal",
+      "source": "fresh-spare-transfer.md",
+      "text": "If the seal is broken, the receiving technician records the discrepancy and holds the part for inspection.",
+      "page_number": null,
+      "start_char": 747,
+      "end_char": 853
+    },
+    {
+      "id": "energy-formula",
+      "source": "fresh-energy-review.md",
+      "text": "Specific energy consumption is the metered electricity in kWh divided by the number of accepted production units for the same calendar month. Rejected units are excluded from the denominator.",
+      "page_number": null,
+      "start_char": 25,
+      "end_char": 216
+    },
+    {
+      "id": "energy-gap",
+      "source": "fresh-energy-review.md",
+      "text": "Flag any meter-data gap longer than two hours for review. Do not silently fill a gap with an estimated reading.",
+      "page_number": null,
+      "start_char": 338,
+      "end_char": 449
+    },
+    {
+      "id": "energy-zero",
+      "source": "fresh-energy-review.md",
+      "text": "For a month with zero accepted units, do not calculate a numeric specific-energy value. Record it as unavailable and explain the zero denominator.",
+      "page_number": null,
+      "start_char": 702,
+      "end_char": 848
+    },
+    {
+      "id": "handover-fields",
+      "source": "fresh-shift-handover.md",
+      "text": "At the end of a shift, the outgoing technician records each open incident's asset ID, current equipment state, work order number, checks completed and checks still pending.",
+      "page_number": null,
+      "start_char": 30,
+      "end_char": 202
+    },
+    {
+      "id": "handover-ack",
+      "source": "fresh-shift-handover.md",
+      "text": "The incoming technician reads that record before continuing work and acknowledges the handover in the maintenance system.",
+      "page_number": null,
+      "start_char": 203,
+      "end_char": 324
+    },
+    {
+      "id": "handover-workorder",
+      "source": "fresh-shift-handover.md",
+      "text": "When an incident spans several shifts, the same work order number is carried forward so the investigation history stays connected.",
+      "page_number": null,
+      "start_char": 534,
+      "end_char": 664
+    }
+  ],
+  "questions": [
+    {
+      "id": "local3-dev-c3142-action",
+      "split": "development",
+      "question": "What should an operator do when C3142 appears during compressor start?",
+      "evidence_ids": [
+        "fault-action"
+      ],
+      "expected_facts": [
+        "Stop the start sequence",
+        "Isolate the compressor",
+        "Contact the utilities engineer"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-c3142-record",
+      "split": "development",
+      "question": "Which four details belong in the C3142 incident record?",
+      "evidence_ids": [
+        "fault-record"
+      ],
+      "expected_facts": [
+        "Equipment identifier",
+        "Inlet pressure reading",
+        "Alarm time",
+        "Controller display message"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-c3142-restart",
+      "split": "development",
+      "question": "Who can authorize another compressor start after C3142?",
+      "evidence_ids": [
+        "fault-restart"
+      ],
+      "expected_facts": [
+        "Utilities engineer after inspection"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-filter-trigger",
+      "split": "development",
+      "question": "When must the compressed-air intake filter be replaced?",
+      "evidence_ids": [
+        "filter-trigger"
+      ],
+      "expected_facts": [
+        "Every 90 calendar days or pressure drop above 18 kPa, whichever comes first"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-filter-gauges",
+      "split": "development",
+      "question": "What must both gauges show before the filter cartridge is removed?",
+      "evidence_ids": [
+        "filter-gauges"
+      ],
+      "expected_facts": [
+        "Both upstream and downstream gauges read zero"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-filter-record",
+      "split": "development",
+      "question": "Which service details are recorded after fitting the filter cartridge?",
+      "evidence_ids": [
+        "filter-record"
+      ],
+      "expected_facts": [
+        "Pressure drop",
+        "Cartridge lot number",
+        "Service date",
+        "Technician identifier"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-transfer-owner",
+      "split": "development",
+      "question": "Who starts a transfer of a spare part between plants?",
+      "evidence_ids": [
+        "transfer-owner"
+      ],
+      "expected_facts": [
+        "Requesting site's maintenance coordinator"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-transfer-fields",
+      "split": "development",
+      "question": "What information must an interplant spare request include?",
+      "evidence_ids": [
+        "transfer-fields"
+      ],
+      "expected_facts": [
+        "Source site",
+        "Destination site",
+        "Asset ID",
+        "Part number",
+        "Urgency"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-transfer-stock",
+      "split": "development",
+      "question": "Who checks source-site stock before approving a spare transfer?",
+      "evidence_ids": [
+        "transfer-stock"
+      ],
+      "expected_facts": [
+        "Central warehouse"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-energy-formula",
+      "split": "development",
+      "question": "How is monthly specific energy consumption calculated?",
+      "evidence_ids": [
+        "energy-formula"
+      ],
+      "expected_facts": [
+        "Metered kWh divided by accepted production units for the same month",
+        "Rejected units excluded"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-handover-fields",
+      "split": "development",
+      "question": "What does the outgoing technician record for each open incident at shift end?",
+      "evidence_ids": [
+        "handover-fields"
+      ],
+      "expected_facts": [
+        "Asset ID",
+        "Equipment state",
+        "Work order number",
+        "Completed checks",
+        "Pending checks"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-dev-no-price",
+      "split": "development",
+      "question": "What is the purchase price of cartridge F-42?",
+      "evidence_ids": [],
+      "expected_facts": [],
+      "abstain": true
+    },
+    {
+      "id": "local3-held-c3142-compare",
+      "split": "held_out",
+      "question": "For C3142, which pressure readings does the utilities engineer compare?",
+      "evidence_ids": [
+        "fault-compare"
+      ],
+      "expected_facts": [
+        "Inlet pressure trend",
+        "Upstream supply reading"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-held-c3142-followup",
+      "split": "held_out",
+      "question": "When C3142 returns within 48 hours, what must the follow-up work order contain or link?",
+      "evidence_ids": [
+        "fault-followup"
+      ],
+      "expected_facts": [
+        "Linked to original incident",
+        "Pressure trend attached"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-held-filter-unreadable",
+      "split": "held_out",
+      "question": "May a technician assume zero pressure when a filter gauge cannot be read?",
+      "evidence_ids": [
+        "filter-unreadable"
+      ],
+      "expected_facts": [
+        "No",
+        "Maintenance restores the gauge before opening the housing"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-held-transfer-cutoff",
+      "split": "held_out",
+      "question": "Does an urgent transfer received before 14:00 guarantee delivery that day?",
+      "evidence_ids": [
+        "transfer-cutoff"
+      ],
+      "expected_facts": [
+        "No",
+        "Reviewed for same-day dispatch only"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-held-transfer-seal",
+      "split": "held_out",
+      "question": "What happens if a transferred spare arrives with a broken package seal?",
+      "evidence_ids": [
+        "transfer-seal"
+      ],
+      "expected_facts": [
+        "Receiving technician records discrepancy",
+        "Holds part for inspection"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-held-energy-zero",
+      "split": "held_out",
+      "question": "How should specific energy consumption be reported when a month has no accepted units?",
+      "evidence_ids": [
+        "energy-zero"
+      ],
+      "expected_facts": [
+        "Unavailable, not numeric",
+        "Explain zero denominator"
+      ],
+      "abstain": false
+    },
+    {
+      "id": "local3-held-no-shipping-charge",
+      "split": "held_out",
+      "question": "What shipping charge applies to an interplant spare transfer?",
+      "evidence_ids": [],
+      "expected_facts": [],
+      "abstain": true
+    },
+    {
+      "id": "local3-held-no-handover-minutes",
+      "split": "held_out",
+      "question": "Within how many minutes must the incoming technician acknowledge a shift handover?",
+      "evidence_ids": [],
+      "expected_facts": [],
+      "abstain": true
+    }
+  ],
+  "source_sha256": {
+    "fresh-compressor-c3142.md": "ffb15952c83207d0bc0b8f7fcea2077b09badb6a3afaf06bdc6c2bbd7a999dfe",
+    "fresh-filter-service.md": "a5ef633f690eec84ee3f7184af85307a5b2615933dbfa9859997b28e7c8f223c",
+    "fresh-spare-transfer.md": "151e4917149c4e65e65ed7cb0bdb39145ddce0c88a1e93bc5da881ad41fb2d84",
+    "fresh-energy-review.md": "23ad5a220c6b959a78577cabd22722d331ef147c56beeeb9a24d7e01db202070",
+    "fresh-shift-handover.md": "10593f9f746c305a8e7c1af25729607c4a42c5654e6ad30dd05d01fa6860f1af"
+  }
+}

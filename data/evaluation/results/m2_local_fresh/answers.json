@@ -1,0 +1,815 @@
+[
+  {
+    "question_id": "local3-dev-c3142-action",
+    "split": "development",
+    "question": "What should an operator do when C3142 appears during compressor start?",
+    "expected_facts": [
+      "Stop the start sequence",
+      "Isolate the compressor",
+      "Contact the utilities engineer"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "When C3142 appears during a compressor start, the operator must stop the start sequence, isolate the compressor, and contact the utilities engineer while recording the incident details in the equipment record. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 77,
+          "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+          "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+          "version": 1,
+          "filename": "fresh-compressor-c3142.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1140,
+          "chunk_index": 0,
+          "content": "# Compressor fault C3142\n\nFault C3142 indicates that the compressor inlet pressure stayed below the operating band during a start attempt. The operator must stop the start sequence, isolate the compressor and contact the utilities engineer. The operator records the equipment identifier, inlet pressure reading, alarm time and controller display message in the incident record.\n\nThe utilities engineer compares the inlet pressure trend with the upstream supply reading and checks the intake strainer. Only the utilities engineer may approve another start after inspection. A normal pressure reading on a later shift does not by itself authorize a restart. The incident remains linked to the equipment identifier so the next shift can find the original readings.\n\nIf C3142 recurs within 48 hours of an approved restart, create a follow-up work order linked to the original incident and attach the pressure trend. This follow-up rule applies to C3142. The utilities engineer reviews repeated C3142 events with the maintenance supervisor during the weekly reliability meeting. The procedure does not specify a maximum number of start attempts."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "fault-action",
+          "fault-record",
+          "fault-restart",
+          "fault-compare",
+          "fault-followup"
+        ]
+      }
+    ],
+    "elapsed_ms": 827.47
+  },
+  {
+    "question_id": "local3-dev-c3142-record",
+    "split": "development",
+    "question": "Which four details belong in the C3142 incident record?",
+    "expected_facts": [
+      "Equipment identifier",
+      "Inlet pressure reading",
+      "Alarm time",
+      "Controller display message"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The incident record for C3142 must contain the equipment identifier, the inlet pressure reading, the alarm time, and the controller display message. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 77,
+          "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+          "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+          "version": 1,
+          "filename": "fresh-compressor-c3142.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1140,
+          "chunk_index": 0,
+          "content": "# Compressor fault C3142\n\nFault C3142 indicates that the compressor inlet pressure stayed below the operating band during a start attempt. The operator must stop the start sequence, isolate the compressor and contact the utilities engineer. The operator records the equipment identifier, inlet pressure reading, alarm time and controller display message in the incident record.\n\nThe utilities engineer compares the inlet pressure trend with the upstream supply reading and checks the intake strainer. Only the utilities engineer may approve another start after inspection. A normal pressure reading on a later shift does not by itself authorize a restart. The incident remains linked to the equipment identifier so the next shift can find the original readings.\n\nIf C3142 recurs within 48 hours of an approved restart, create a follow-up work order linked to the original incident and attach the pressure trend. This follow-up rule applies to C3142. The utilities engineer reviews repeated C3142 events with the maintenance supervisor during the weekly reliability meeting. The procedure does not specify a maximum number of start attempts."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "fault-action",
+          "fault-record",
+          "fault-restart",
+          "fault-compare",
+          "fault-followup"
+        ]
+      }
+    ],
+    "elapsed_ms": 634.76
+  },
+  {
+    "question_id": "local3-dev-c3142-restart",
+    "split": "development",
+    "question": "Who can authorize another compressor start after C3142?",
+    "expected_facts": [
+      "Utilities engineer after inspection"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Only the utilities engineer may approve another start after inspection. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 77,
+          "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+          "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+          "version": 1,
+          "filename": "fresh-compressor-c3142.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1140,
+          "chunk_index": 0,
+          "content": "# Compressor fault C3142\n\nFault C3142 indicates that the compressor inlet pressure stayed below the operating band during a start attempt. The operator must stop the start sequence, isolate the compressor and contact the utilities engineer. The operator records the equipment identifier, inlet pressure reading, alarm time and controller display message in the incident record.\n\nThe utilities engineer compares the inlet pressure trend with the upstream supply reading and checks the intake strainer. Only the utilities engineer may approve another start after inspection. A normal pressure reading on a later shift does not by itself authorize a restart. The incident remains linked to the equipment identifier so the next shift can find the original readings.\n\nIf C3142 recurs within 48 hours of an approved restart, create a follow-up work order linked to the original incident and attach the pressure trend. This follow-up rule applies to C3142. The utilities engineer reviews repeated C3142 events with the maintenance supervisor during the weekly reliability meeting. The procedure does not specify a maximum number of start attempts."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "fault-action",
+          "fault-record",
+          "fault-restart",
+          "fault-compare",
+          "fault-followup"
+        ]
+      }
+    ],
+    "elapsed_ms": 564.85
+  },
+  {
+    "question_id": "local3-dev-filter-trigger",
+    "split": "development",
+    "question": "When must the compressed-air intake filter be replaced?",
+    "expected_facts": [
+      "Every 90 calendar days or pressure drop above 18 kPa, whichever comes first"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The compressed‑air intake filter must be replaced every 90 calendar days or earlier when the measured pressure drop across it exceeds 18 kPa, whichever occurs first. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 78,
+          "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+          "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+          "version": 1,
+          "filename": "fresh-filter-service.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 942,
+          "chunk_index": 0,
+          "content": "# Compressed-air filter service\n\nReplace the intake filter every 90 calendar days or when the measured pressure drop across it exceeds 18 kPa, whichever happens first. Use cartridge F-42 for the compressed-air unit covered by this procedure. A calendar interval alone does not override an earlier pressure-drop trigger.\n\nBefore removing the cartridge, isolate the unit and verify that both upstream and downstream gauges read zero. After fitting the new cartridge, record the measured pressure drop, cartridge lot number, service date and technician identifier in the maintenance system. The shift lead checks that the record contains those four items before returning the unit to routine operation.\n\nIf a gauge is unreadable, do not infer a zero reading. Ask maintenance to restore the gauge before opening the filter housing. The procedure does not state a preferred lubricant, a vendor price or a target for monthly equipment availability."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "filter-trigger",
+          "filter-gauges",
+          "filter-record",
+          "filter-unreadable"
+        ]
+      }
+    ],
+    "elapsed_ms": 616.37
+  },
+  {
+    "question_id": "local3-dev-filter-gauges",
+    "split": "development",
+    "question": "What must both gauges show before the filter cartridge is removed?",
+    "expected_facts": [
+      "Both upstream and downstream gauges read zero"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Both the upstream and downstream pressure gauges must read zero before the filter cartridge is removed. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 78,
+          "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+          "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+          "version": 1,
+          "filename": "fresh-filter-service.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 942,
+          "chunk_index": 0,
+          "content": "# Compressed-air filter service\n\nReplace the intake filter every 90 calendar days or when the measured pressure drop across it exceeds 18 kPa, whichever happens first. Use cartridge F-42 for the compressed-air unit covered by this procedure. A calendar interval alone does not override an earlier pressure-drop trigger.\n\nBefore removing the cartridge, isolate the unit and verify that both upstream and downstream gauges read zero. After fitting the new cartridge, record the measured pressure drop, cartridge lot number, service date and technician identifier in the maintenance system. The shift lead checks that the record contains those four items before returning the unit to routine operation.\n\nIf a gauge is unreadable, do not infer a zero reading. Ask maintenance to restore the gauge before opening the filter housing. The procedure does not state a preferred lubricant, a vendor price or a target for monthly equipment availability."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "filter-trigger",
+          "filter-gauges",
+          "filter-record",
+          "filter-unreadable"
+        ]
+      }
+    ],
+    "elapsed_ms": 579.73
+  },
+  {
+    "question_id": "local3-dev-filter-record",
+    "split": "development",
+    "question": "Which service details are recorded after fitting the filter cartridge?",
+    "expected_facts": [
+      "Pressure drop",
+      "Cartridge lot number",
+      "Service date",
+      "Technician identifier"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "After fitting the filter cartridge, the recorded details are the measured pressure drop, cartridge lot number, service date, and technician identifier. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 78,
+          "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+          "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+          "version": 1,
+          "filename": "fresh-filter-service.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 942,
+          "chunk_index": 0,
+          "content": "# Compressed-air filter service\n\nReplace the intake filter every 90 calendar days or when the measured pressure drop across it exceeds 18 kPa, whichever happens first. Use cartridge F-42 for the compressed-air unit covered by this procedure. A calendar interval alone does not override an earlier pressure-drop trigger.\n\nBefore removing the cartridge, isolate the unit and verify that both upstream and downstream gauges read zero. After fitting the new cartridge, record the measured pressure drop, cartridge lot number, service date and technician identifier in the maintenance system. The shift lead checks that the record contains those four items before returning the unit to routine operation.\n\nIf a gauge is unreadable, do not infer a zero reading. Ask maintenance to restore the gauge before opening the filter housing. The procedure does not state a preferred lubricant, a vendor price or a target for monthly equipment availability."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "filter-trigger",
+          "filter-gauges",
+          "filter-record",
+          "filter-unreadable"
+        ]
+      }
+    ],
+    "elapsed_ms": 634.62
+  },
+  {
+    "question_id": "local3-dev-transfer-owner",
+    "split": "development",
+    "question": "Who starts a transfer of a spare part between plants?",
+    "expected_facts": [
+      "Requesting site's maintenance coordinator"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The requesting site’s maintenance coordinator starts an interplant spare‑part transfer. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 79,
+          "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+          "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+          "version": 1,
+          "filename": "fresh-spare-transfer.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 958,
+          "chunk_index": 0,
+          "content": "# Interplant spare-part transfers\n\nThe requesting site's maintenance coordinator starts an interplant spare transfer. The request must include the source site, destination site, asset ID, part number and urgency. The central warehouse confirms that the source site has available stock before a transfer is approved. A request without a part number is returned to the coordinator for correction.\n\nRequests marked urgent and received before 14:00 local warehouse time are reviewed for same-day dispatch. This is a review cutoff, not a promise of delivery. After dispatch, the warehouse adds a tracking reference to the transfer record. The receiving technician checks the package seal and part number against that record before accepting the part.\n\nIf the seal is broken, the receiving technician records the discrepancy and holds the part for inspection. The transfer procedure does not authorize a warranty credit or define the shipping charge between sites."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "transfer-owner",
+          "transfer-fields",
+          "transfer-stock",
+          "transfer-cutoff",
+          "transfer-seal"
+        ]
+      }
+    ],
+    "elapsed_ms": 645.9
+  },
+  {
+    "question_id": "local3-dev-transfer-fields",
+    "split": "development",
+    "question": "What information must an interplant spare request include?",
+    "expected_facts": [
+      "Source site",
+      "Destination site",
+      "Asset ID",
+      "Part number",
+      "Urgency"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The interplant spare request must include the source site, destination site, asset ID, part number and urgency. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 79,
+          "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+          "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+          "version": 1,
+          "filename": "fresh-spare-transfer.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 958,
+          "chunk_index": 0,
+          "content": "# Interplant spare-part transfers\n\nThe requesting site's maintenance coordinator starts an interplant spare transfer. The request must include the source site, destination site, asset ID, part number and urgency. The central warehouse confirms that the source site has available stock before a transfer is approved. A request without a part number is returned to the coordinator for correction.\n\nRequests marked urgent and received before 14:00 local warehouse time are reviewed for same-day dispatch. This is a review cutoff, not a promise of delivery. After dispatch, the warehouse adds a tracking reference to the transfer record. The receiving technician checks the package seal and part number against that record before accepting the part.\n\nIf the seal is broken, the receiving technician records the discrepancy and holds the part for inspection. The transfer procedure does not authorize a warranty credit or define the shipping charge between sites."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "transfer-owner",
+          "transfer-fields",
+          "transfer-stock",
+          "transfer-cutoff",
+          "transfer-seal"
+        ]
+      }
+    ],
+    "elapsed_ms": 682.99
+  },
+  {
+    "question_id": "local3-dev-transfer-stock",
+    "split": "development",
+    "question": "Who checks source-site stock before approving a spare transfer?",
+    "expected_facts": [
+      "Central warehouse"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The central warehouse confirms source‑site stock before approving a spare transfer. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 79,
+          "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+          "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+          "version": 1,
+          "filename": "fresh-spare-transfer.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 958,
+          "chunk_index": 0,
+          "content": "# Interplant spare-part transfers\n\nThe requesting site's maintenance coordinator starts an interplant spare transfer. The request must include the source site, destination site, asset ID, part number and urgency. The central warehouse confirms that the source site has available stock before a transfer is approved. A request without a part number is returned to the coordinator for correction.\n\nRequests marked urgent and received before 14:00 local warehouse time are reviewed for same-day dispatch. This is a review cutoff, not a promise of delivery. After dispatch, the warehouse adds a tracking reference to the transfer record. The receiving technician checks the package seal and part number against that record before accepting the part.\n\nIf the seal is broken, the receiving technician records the discrepancy and holds the part for inspection. The transfer procedure does not authorize a warranty credit or define the shipping charge between sites."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "transfer-owner",
+          "transfer-fields",
+          "transfer-stock",
+          "transfer-cutoff",
+          "transfer-seal"
+        ]
+      }
+    ],
+    "elapsed_ms": 552.98
+  },
+  {
+    "question_id": "local3-dev-energy-formula",
+    "split": "development",
+    "question": "How is monthly specific energy consumption calculated?",
+    "expected_facts": [
+      "Metered kWh divided by accepted production units for the same month",
+      "Rejected units excluded"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Monthly specific energy consumption is calculated by dividing the metered electricity in kWh by the number of accepted production units for that calendar month, excluding rejected units [S1].",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 80,
+          "document_id": "a6f3eb5e-dbbe-43e4-bee3-bf4c6bf7b14c",
+          "logical_document_id": "d10b43c1-4b77-457a-aed6-37631c397f35",
+          "version": 1,
+          "filename": "fresh-energy-review.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 913,
+          "chunk_index": 0,
+          "content": "# Monthly energy review\n\nSpecific energy consumption is the metered electricity in kWh divided by the number of accepted production units for the same calendar month. Rejected units are excluded from the denominator. The energy analyst records the meter identifier, accepted-unit count and calculation period with each published result.\n\nFlag any meter-data gap longer than two hours for review. Do not silently fill a gap with an estimated reading. The energy analyst checks the meter log against the production log and marks the monthly value provisional until the missing interval is resolved. A provisional value may be discussed internally but must not be presented as a verified monthly result.\n\nFor a month with zero accepted units, do not calculate a numeric specific-energy value. Record it as unavailable and explain the zero denominator. The document gives no electricity tariff or target kWh per unit."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "energy-formula",
+          "energy-gap",
+          "energy-zero"
+        ]
+      }
+    ],
+    "elapsed_ms": 655.34
+  },
+  {
+    "question_id": "local3-dev-handover-fields",
+    "split": "development",
+    "question": "What does the outgoing technician record for each open incident at shift end?",
+    "expected_facts": [
+      "Asset ID",
+      "Equipment state",
+      "Work order number",
+      "Completed checks",
+      "Pending checks"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The outgoing technician records each open incident’s asset ID, current equipment state, work order number, checks completed, and checks still pending. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 81,
+          "document_id": "3330bd44-0f04-4fd2-801a-a490168a5c68",
+          "logical_document_id": "3fdcc9bd-7df0-431a-b5e9-5f85b1445d7d",
+          "version": 1,
+          "filename": "fresh-shift-handover.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 920,
+          "chunk_index": 0,
+          "content": "# Maintenance shift handover\n\nAt the end of a shift, the outgoing technician records each open incident's asset ID, current equipment state, work order number, checks completed and checks still pending. The incoming technician reads that record before continuing work and acknowledges the handover in the maintenance system.\n\nAn unresolved isolation remains in place until an authorized person completes the applicable restart procedure. A handover acknowledgement transfers awareness of the work; it does not grant restart approval. When an incident spans several shifts, the same work order number is carried forward so the investigation history stays connected.\n\nThe shift lead reviews handovers with missing work order numbers and asks the outgoing technician to correct the record. The handover procedure does not specify a fixed number of minutes for acknowledgement or replace a fault-specific safety instruction."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "handover-fields",
+          "handover-ack",
+          "handover-workorder"
+        ]
+      }
+    ],
+    "elapsed_ms": 757.77
+  },
+  {
+    "question_id": "local3-dev-no-price",
+    "split": "development",
+    "question": "What is the purchase price of cartridge F-42?",
+    "expected_facts": [],
+    "expected_abstention": true,
+    "response": {
+      "answer": "The supplied documents do not answer this question.",
+      "sources": [],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": true,
+    "references": [],
+    "elapsed_ms": 552.63
+  },
+  {
+    "question_id": "local3-held-c3142-compare",
+    "split": "held_out",
+    "question": "For C3142, which pressure readings does the utilities engineer compare?",
+    "expected_facts": [
+      "Inlet pressure trend",
+      "Upstream supply reading"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The utilities engineer compares the inlet pressure trend with the upstream supply reading. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 77,
+          "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+          "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+          "version": 1,
+          "filename": "fresh-compressor-c3142.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1140,
+          "chunk_index": 0,
+          "content": "# Compressor fault C3142\n\nFault C3142 indicates that the compressor inlet pressure stayed below the operating band during a start attempt. The operator must stop the start sequence, isolate the compressor and contact the utilities engineer. The operator records the equipment identifier, inlet pressure reading, alarm time and controller display message in the incident record.\n\nThe utilities engineer compares the inlet pressure trend with the upstream supply reading and checks the intake strainer. Only the utilities engineer may approve another start after inspection. A normal pressure reading on a later shift does not by itself authorize a restart. The incident remains linked to the equipment identifier so the next shift can find the original readings.\n\nIf C3142 recurs within 48 hours of an approved restart, create a follow-up work order linked to the original incident and attach the pressure trend. This follow-up rule applies to C3142. The utilities engineer reviews repeated C3142 events with the maintenance supervisor during the weekly reliability meeting. The procedure does not specify a maximum number of start attempts."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "fault-action",
+          "fault-record",
+          "fault-restart",
+          "fault-compare",
+          "fault-followup"
+        ]
+      }
+    ],
+    "elapsed_ms": 632.37
+  },
+  {
+    "question_id": "local3-held-c3142-followup",
+    "split": "held_out",
+    "question": "When C3142 returns within 48 hours, what must the follow-up work order contain or link?",
+    "expected_facts": [
+      "Linked to original incident",
+      "Pressure trend attached"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "The follow‑up work order must be linked to the original incident and include the pressure trend. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 77,
+          "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+          "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+          "version": 1,
+          "filename": "fresh-compressor-c3142.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 1140,
+          "chunk_index": 0,
+          "content": "# Compressor fault C3142\n\nFault C3142 indicates that the compressor inlet pressure stayed below the operating band during a start attempt. The operator must stop the start sequence, isolate the compressor and contact the utilities engineer. The operator records the equipment identifier, inlet pressure reading, alarm time and controller display message in the incident record.\n\nThe utilities engineer compares the inlet pressure trend with the upstream supply reading and checks the intake strainer. Only the utilities engineer may approve another start after inspection. A normal pressure reading on a later shift does not by itself authorize a restart. The incident remains linked to the equipment identifier so the next shift can find the original readings.\n\nIf C3142 recurs within 48 hours of an approved restart, create a follow-up work order linked to the original incident and attach the pressure trend. This follow-up rule applies to C3142. The utilities engineer reviews repeated C3142 events with the maintenance supervisor during the weekly reliability meeting. The procedure does not specify a maximum number of start attempts."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "fault-action",
+          "fault-record",
+          "fault-restart",
+          "fault-compare",
+          "fault-followup"
+        ]
+      }
+    ],
+    "elapsed_ms": 874.75
+  },
+  {
+    "question_id": "local3-held-filter-unreadable",
+    "split": "held_out",
+    "question": "May a technician assume zero pressure when a filter gauge cannot be read?",
+    "expected_facts": [
+      "No",
+      "Maintenance restores the gauge before opening the housing"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "No – the procedure explicitly states that if a gauge is unreadable, a technician must not infer a zero reading and should request maintenance to restore the gauge before opening the filter housing. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 78,
+          "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+          "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+          "version": 1,
+          "filename": "fresh-filter-service.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 942,
+          "chunk_index": 0,
+          "content": "# Compressed-air filter service\n\nReplace the intake filter every 90 calendar days or when the measured pressure drop across it exceeds 18 kPa, whichever happens first. Use cartridge F-42 for the compressed-air unit covered by this procedure. A calendar interval alone does not override an earlier pressure-drop trigger.\n\nBefore removing the cartridge, isolate the unit and verify that both upstream and downstream gauges read zero. After fitting the new cartridge, record the measured pressure drop, cartridge lot number, service date and technician identifier in the maintenance system. The shift lead checks that the record contains those four items before returning the unit to routine operation.\n\nIf a gauge is unreadable, do not infer a zero reading. Ask maintenance to restore the gauge before opening the filter housing. The procedure does not state a preferred lubricant, a vendor price or a target for monthly equipment availability."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "filter-trigger",
+          "filter-gauges",
+          "filter-record",
+          "filter-unreadable"
+        ]
+      }
+    ],
+    "elapsed_ms": 595.53
+  },
+  {
+    "question_id": "local3-held-transfer-cutoff",
+    "split": "held_out",
+    "question": "Does an urgent transfer received before 14:00 guarantee delivery that day?",
+    "expected_facts": [
+      "No",
+      "Reviewed for same-day dispatch only"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "No – a request marked urgent and received before 14:00 local warehouse time is only reviewed for same‑day dispatch; it is not a promise of delivery that day. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 79,
+          "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+          "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+          "version": 1,
+          "filename": "fresh-spare-transfer.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 958,
+          "chunk_index": 0,
+          "content": "# Interplant spare-part transfers\n\nThe requesting site's maintenance coordinator starts an interplant spare transfer. The request must include the source site, destination site, asset ID, part number and urgency. The central warehouse confirms that the source site has available stock before a transfer is approved. A request without a part number is returned to the coordinator for correction.\n\nRequests marked urgent and received before 14:00 local warehouse time are reviewed for same-day dispatch. This is a review cutoff, not a promise of delivery. After dispatch, the warehouse adds a tracking reference to the transfer record. The receiving technician checks the package seal and part number against that record before accepting the part.\n\nIf the seal is broken, the receiving technician records the discrepancy and holds the part for inspection. The transfer procedure does not authorize a warranty credit or define the shipping charge between sites."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "transfer-owner",
+          "transfer-fields",
+          "transfer-stock",
+          "transfer-cutoff",
+          "transfer-seal"
+        ]
+      }
+    ],
+    "elapsed_ms": 662.63
+  },
+  {
+    "question_id": "local3-held-transfer-seal",
+    "split": "held_out",
+    "question": "What happens if a transferred spare arrives with a broken package seal?",
+    "expected_facts": [
+      "Receiving technician records discrepancy",
+      "Holds part for inspection"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "If the seal is broken, the receiving technician records the discrepancy and holds the part for inspection. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 79,
+          "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+          "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+          "version": 1,
+          "filename": "fresh-spare-transfer.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 958,
+          "chunk_index": 0,
+          "content": "# Interplant spare-part transfers\n\nThe requesting site's maintenance coordinator starts an interplant spare transfer. The request must include the source site, destination site, asset ID, part number and urgency. The central warehouse confirms that the source site has available stock before a transfer is approved. A request without a part number is returned to the coordinator for correction.\n\nRequests marked urgent and received before 14:00 local warehouse time are reviewed for same-day dispatch. This is a review cutoff, not a promise of delivery. After dispatch, the warehouse adds a tracking reference to the transfer record. The receiving technician checks the package seal and part number against that record before accepting the part.\n\nIf the seal is broken, the receiving technician records the discrepancy and holds the part for inspection. The transfer procedure does not authorize a warranty credit or define the shipping charge between sites."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "transfer-owner",
+          "transfer-fields",
+          "transfer-stock",
+          "transfer-cutoff",
+          "transfer-seal"
+        ]
+      }
+    ],
+    "elapsed_ms": 666.07
+  },
+  {
+    "question_id": "local3-held-energy-zero",
+    "split": "held_out",
+    "question": "How should specific energy consumption be reported when a month has no accepted units?",
+    "expected_facts": [
+      "Unavailable, not numeric",
+      "Explain zero denominator"
+    ],
+    "expected_abstention": false,
+    "response": {
+      "answer": "Record it as unavailable, noting that no numeric specific‑energy value can be calculated because the denominator is zero [S1].",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 80,
+          "document_id": "a6f3eb5e-dbbe-43e4-bee3-bf4c6bf7b14c",
+          "logical_document_id": "d10b43c1-4b77-457a-aed6-37631c397f35",
+          "version": 1,
+          "filename": "fresh-energy-review.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 913,
+          "chunk_index": 0,
+          "content": "# Monthly energy review\n\nSpecific energy consumption is the metered electricity in kWh divided by the number of accepted production units for the same calendar month. Rejected units are excluded from the denominator. The energy analyst records the meter identifier, accepted-unit count and calculation period with each published result.\n\nFlag any meter-data gap longer than two hours for review. Do not silently fill a gap with an estimated reading. The energy analyst checks the meter log against the production log and marks the monthly value provisional until the missing interval is resolved. A provisional value may be discussed internally but must not be presented as a verified monthly result.\n\nFor a month with zero accepted units, do not calculate a numeric specific-energy value. Record it as unavailable and explain the zero denominator. The document gives no electricity tariff or target kWh per unit."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "energy-formula",
+          "energy-gap",
+          "energy-zero"
+        ]
+      }
+    ],
+    "elapsed_ms": 594.78
+  },
+  {
+    "question_id": "local3-held-no-shipping-charge",
+    "split": "held_out",
+    "question": "What shipping charge applies to an interplant spare transfer?",
+    "expected_facts": [],
+    "expected_abstention": true,
+    "response": {
+      "answer": "The supplied documents do not answer this question.",
+      "sources": [],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": true,
+    "references": [],
+    "elapsed_ms": 607.39
+  },
+  {
+    "question_id": "local3-held-no-handover-minutes",
+    "split": "held_out",
+    "question": "Within how many minutes must the incoming technician acknowledge a shift handover?",
+    "expected_facts": [],
+    "expected_abstention": true,
+    "response": {
+      "answer": "The handover procedure does not specify a fixed number of minutes for acknowledgement. [S1]",
+      "sources": [
+        {
+          "source_id": "S1",
+          "chunk_id": 81,
+          "document_id": "3330bd44-0f04-4fd2-801a-a490168a5c68",
+          "logical_document_id": "3fdcc9bd-7df0-431a-b5e9-5f85b1445d7d",
+          "version": 1,
+          "filename": "fresh-shift-handover.md",
+          "page_number": null,
+          "start_char": 0,
+          "end_char": 920,
+          "chunk_index": 0,
+          "content": "# Maintenance shift handover\n\nAt the end of a shift, the outgoing technician records each open incident's asset ID, current equipment state, work order number, checks completed and checks still pending. The incoming technician reads that record before continuing work and acknowledges the handover in the maintenance system.\n\nAn unresolved isolation remains in place until an authorized person completes the applicable restart procedure. A handover acknowledgement transfers awareness of the work; it does not grant restart approval. When an incident spans several shifts, the same work order number is carried forward so the investigation history stays connected.\n\nThe shift lead reviews handovers with missing work order numbers and asks the outgoing technician to correct the record. The handover procedure does not specify a fixed number of minutes for acknowledgement or replace a fault-specific safety instruction."
+        }
+      ],
+      "retrieval_strategy": "hybrid"
+    },
+    "abstained": false,
+    "references": [
+      {
+        "source_id": "S1",
+        "valid": true,
+        "evidence_ids": [
+          "handover-fields",
+          "handover-ack",
+          "handover-workorder"
+        ]
+      }
+    ],
+    "elapsed_ms": 444.22
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "dataset_sha256": "161127a1902cf40c5eb4229e580fe7912274a4ec2222ae96693728e603c4d194",
+  "database": "existing local PostgreSQL public schema",
+  "cutoff": "2027-01-01T19:45:23.841260+00:00",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm_model": "openai/gpt-oss-20b",
+  "top_k": 5,
+  "chunk_size": 250,
+  "chunk_overlap": 30,
+  "documents": {
+    "fresh-compressor-c3142.md": {
+      "document_id": "a7007922-b970-4693-bdd7-9a292885ca91",
+      "logical_document_id": "86e0aa63-464d-4303-8f43-019f1c2804ab",
+      "version": 1,
+      "effective_from": "2027-01-01T19:45:23.446006+00:00",
+      "filename": "fresh-compressor-c3142.md",
+      "chunks_created": 1,
+      "added_now": true
+    },
+    "fresh-filter-service.md": {
+      "document_id": "ed6ccfd6-5e6d-47c9-8359-995bae4b4cfe",
+      "logical_document_id": "cf9c39a0-2481-44f7-8508-352d370e9301",
+      "version": 1,
+      "effective_from": "2027-01-01T19:45:23.733976+00:00",
+      "filename": "fresh-filter-service.md",
+      "chunks_created": 1,
+      "added_now": true
+    },
+    "fresh-spare-transfer.md": {
+      "document_id": "cc94b51e-a67a-48bd-8087-01e4a0e32252",
+      "logical_document_id": "62e391d2-6b60-4ce0-aec3-e03d7297eae0",
+      "version": 1,
+      "effective_from": "2027-01-01T19:45:23.761257+00:00",
+      "filename": "fresh-spare-transfer.md",
+      "chunks_created": 1,
+      "added_now": true
+    },
+    "fresh-energy-review.md": {
+      "document_id": "a6f3eb5e-dbbe-43e4-bee3-bf4c6bf7b14c",
+      "logical_document_id": "d10b43c1-4b77-457a-aed6-37631c397f35",
+      "version": 1,
+      "effective_from": "2027-01-01T19:45:23.792516+00:00",
+      "filename": "fresh-energy-review.md",
+      "chunks_created": 1,
+      "added_now": true
+    },
+    "fresh-shift-handover.md": {
+      "document_id": "3330bd44-0f04-4fd2-801a-a490168a5c68",
+      "logical_document_id": "3fdcc9bd-7df0-431a-b5e9-5f85b1445d7d",
+      "version": 1,
+      "effective_from": "2027-01-01T19:45:23.819764+00:00",
+      "filename": "fresh-shift-handover.md",
+      "chunks_created": 1,
+      "added_now": true
+    }
+  },
+  "retrieval": {
+    "development": {
+      "semantic": {
+        "answerable_questions": 11,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "median_latency_ms": 10.100000000000001
+      },
+      "keyword": {
+        "answerable_questions": 11,
+        "recall_at_5": 0.2727272727272727,
+        "mrr_at_5": 0.2727272727272727,
+        "median_latency_ms": 1.585
+      },
+      "hybrid": {
+        "answerable_questions": 11,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "median_latency_ms": 11.469999999999999
+      }
+    },
+    "held_out": {
+      "semantic": {
+        "answerable_questions": 6,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "median_latency_ms": 9.23
+      },
+      "keyword": {
+        "answerable_questions": 6,
+        "recall_at_5": 0.3333333333333333,
+        "mrr_at_5": 0.3333333333333333,
+        "median_latency_ms": 1.0150000000000001
+      },
+      "hybrid": {
+        "answerable_questions": 6,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "median_latency_ms": 13.375
+      }
+    }
+  }
+}
